@@ -1,0 +1,315 @@
+{
+  "generatedAt": "2026-12-16T23:30:06+02:00",
+  "run": 2,
+  "baseline": false,
+  "stats": {
+    "sourcesOk": 4,
+    "sourcesTotal": 4,
+    "candidatesTotal": 95,
+    "candidatesNew": 0,
+    "knownHits": 22,
+    "seenTotal": 95,
+    "orFree": 13,
+    "zenFree": 10
+  },
+  "sources": [
+    {
+      "id": "freellm-apis",
+      "title": "awesome-freellm-apis (freellm.net)",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "ok": true,
+      "entries": 21,
+      "newCount": 0,
+      "error": null
+    },
+    {
+      "id": "awesome-free-models",
+      "title": "awesome-free-models (12britz)",
+      "url": "https://github.com/12britz/awesome-free-models",
+      "ok": true,
+      "entries": 118,
+      "newCount": 0,
+      "error": null
+    },
+    {
+      "id": "mnfst-free-llm-apis",
+      "title": "awesome-free-llm-apis (mnfst)",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "ok": true,
+      "entries": 18,
+      "newCount": 0,
+      "error": null
+    },
+    {
+      "id": "free-for-dev",
+      "title": "free-for-dev (ripienaar)",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "ok": true,
+      "entries": 24,
+      "newCount": 0,
+      "error": null
+    }
+  ],
+  "newModels": [],
+  "removedModels": [],
+  "newCandidates": [],
+  "candidates": [
+    {
+      "name": "ModelScope",
+      "url": "https://modelscope.cn",
+      "domain": "modelscope.cn",
+      "desc": "33 бесплатных моделей · карта: registration · контекст 1M · Vision, Reasoning",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 33,
+        "card": "Registration",
+        "context": "1M",
+        "modalities": "Vision, Reasoning"
+      }
+    },
+    {
+      "name": "Agnes AI",
+      "url": "https://platform.agnes-ai.com",
+      "domain": "platform.agnes-ai.com",
+      "desc": "6 бесплатных моделей · карта: no · контекст 256K · Multimodal",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 6,
+        "card": "No",
+        "context": "256K",
+        "modalities": "Multimodal"
+      }
+    },
+    {
+      "name": "Aion Labs",
+      "url": "https://www.aionlabs.ai",
+      "domain": "aionlabs.ai",
+      "desc": "4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "128K",
+        "modalities": "Text, Reasoning"
+      }
+    },
+    {
+      "name": "Gonka Broker",
+      "url": "https://app.gonkabroker.com",
+      "domain": "app.gonkabroker.com",
+      "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "400K",
+        "modalities": "Multimodal"
+      }
+    },
+    {
+      "name": "Z AI (Zhipu AI)",
+      "url": "https://open.bigmodel.cn",
+      "domain": "open.bigmodel.cn",
+      "desc": "4 бесплатных моделей · карта: no · контекст 200K · Multimodal",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "200K",
+        "modalities": "Multimodal"
+      }
+    },
+    {
+      "name": "Chutes.ai",
+      "url": "https://chutes.ai",
+      "domain": "chutes.ai",
+      "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text, Reasoning",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "131K",
+        "modalities": "Text, Reasoning"
+      }
+    },
+    {
+      "name": "Glhf.chat",
+      "url": "https://glhf.chat",
+      "domain": "glhf.chat",
+      "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "131K",
+        "modalities": "Text"
+      }
+    },
+    {
+      "name": "Grok (xAI)",
+      "url": "https://console.x.ai",
+      "domain": "console.x.ai",
+      "desc": "2 бесплатных моделей · карта: registration · контекст 131K · Text",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 2,
+        "card": "Registration",
+        "context": "131K",
+        "modalities": "Text"
+      }
+    },
+    {
+      "name": "SiliconFlow",
+      "url": "https://cloud.siliconflow.cn",
+      "domain": "cloud.siliconflow.cn",
+      "desc": "2 бесплатных моделей · карта: no · контекст 0 · Text",
+      "source": "freellm-apis",
+      "sources": [
+        "freellm-apis"
+      ],
+      "isNew": false,
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "0",
+        "modalities": "Text"
+      }
+    },
+    {
+      "name": "9Router",
+      "url": "https://9router.com/",
+      "domain": "9router.com",
+      "desc": "Open-source gateway connecting 40+ providers with RTK token compression (2-4x reduction). One API key for all services. Free-tier routing to Kiro AI (~50 credits/mo: Claude 4.5 + GLM-5 + MiniMax), OpenCode Free (no auth), and Vertex AI ($30",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "AI21 Labs",
+      "url": "https://www.ai21.com/",
+      "domain": "ai21.com",
+      "desc": "$10 trial credits, valid for 7 days (not 3 months). Access to Jamba 1.5, Jamba 1.6, and other AI21 models. No credit card required to start.",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "Aider",
+      "url": "https://aider.chat/",
+      "domain": "aider.chat",
+      "desc": "AI pair programming in the terminal. Edits code in your local git repo. Supports GPT, Claude, and local models. GitHub",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "AINative Studio",
+      "url": "https://ainative.studio/free-llm-api",
+      "domain": "ainative.studio",
+      "desc": "Free tier ended (was 10M tokens/month). Now a $5/mo Hobbyist plan with a 3-day trial only. 84+ models (Llama, DeepSeek, Mistral, Qwen).",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "Alibaba DashScope",
+      "url": "https://cn.aliyun.com/product/bailian",
+      "domain": "cn.aliyun.com",
+      "desc": "Rebranded: DashScope → Alibaba Cloud Model Studio (Bailian). Free tier for new users (100M+ free tokens) on Qwen models via OpenAI-compatible API. (dashscope.aliyun.com now redirects to Bailian.)",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "Amazon Bedrock",
+      "url": "https://aws.amazon.com/bedrock/",
+      "domain": "aws.amazon.com",
+      "desc": "$200 AWS credits for new customers. Access to Llama, Mistral, Claude, Titan, and other foundation models via API.",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
+      "name": "Anakin.ai",
+      "url": "https://anakin.ai/",
+      "domain": "anakin.ai",
+      "desc": "30 daily free credits for accessing multiple AI models. Web chat interface and API access. Supports GPT-4, Claude, and open-weight models.",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
+    }
+  ],
+  "providerChanges": [],
+  "statusChanges": [],
+  "history": [
+    {
+      "at": "2026-12-16T23:29:54+02:00",
+      "type": "run",
+      "text": "Базовый срез: источников 4/4, кандидатов 95, моделей OpenRouter 13 / Zen 10"
+    }
+  ],
+  "errors": []
+}

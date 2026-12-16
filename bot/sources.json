@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "freellm-apis",
+      "title": "awesome-freellm-apis (freellm.net)",
+      "repo": "open-free-llm-api/awesome-freellm-apis",
+      "raw": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/README.md",
+      "home": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "kind": "table",
+      "note": "Таблица провайдеров: число бесплатных моделей, нужна ли карта, максимальный контекст"
+    },
+    {
+      "id": "awesome-free-models",
+      "title": "awesome-free-models (12britz)",
+      "repo": "12britz/awesome-free-models",
+      "raw": "https://raw.githubusercontent.com/12britz/awesome-free-models/main/README.md",
+      "home": "https://github.com/12britz/awesome-free-models",
+      "kind": "sections",
+      "sections": ["Free API Providers", "Free API Routers", "AI Coding Assistants", "Local Inference Tools", "AI Chatbot UIs"],
+      "note": "Подборки бесплатных API, роутеров, CLI-агентов и локальных инструментов"
+    },
+    {
+      "id": "mnfst-free-llm-apis",
+      "title": "awesome-free-llm-apis (mnfst)",
+      "repo": "mnfst/awesome-free-llm-apis",
+      "raw": "https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/README.md",
+      "home": "https://github.com/mnfst/awesome-free-llm-apis",
+      "kind": "h3links",
+      "resolve": true,
+      "note": "Провайдеры с постоянным бесплатным тарифом; ссылки-редиректы разворачиваются в сайты"
+    },
+    {
+      "id": "free-for-dev",
+      "title": "free-for-dev (ripienaar)",
+      "repo": "ripienaar/free-for-dev",
+      "raw": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
+      "home": "https://github.com/ripienaar/free-for-dev",
+      "kind": "sections",
+      "sections": ["Generative AI"],
+      "note": "Раздел Generative AI: сервисы с бесплатным тарифом и лимитами прямо в описании"
+    }
+  ],
+  "github_search": {
+    "queries": [
+      "free llm api in:name,description",
+      "awesome free ai models in:name,description",
+      "free ai tools awesome in:name,description"
+    ],
+    "min_stars": 250,
+    "max_new_per_run": 2,
+    "max_auto_sources": 8,
+    "interval_days": 7
+  },
+  "ignore_domains": [
+    "github.com", "raw.githubusercontent.com", "gist.github.com", "githubusercontent.com",
+    "shields.io", "img.shields.io", "badgen.net", "awesome.re", "gitgem.org", "trendshift.io",
+    "star-history.com", "contrib.rocks", "codecov.io", "opencollective.com",
+    "youtube.com", "youtu.be", "twitter.com", "x.com", "discord.gg", "discord.com", "reddit.com",
+    "t.me", "telegram.me", "medium.com", "dev.to", "habr.com", "news.ycombinator.com",
+    "producthunt.com", "linkedin.com", "facebook.com", "instagram.com", "threads.net",
+    "stackoverflow.com", "google.com", "forms.gle", "docs.google.com", "w3.org",
+    "creativecommons.org", "opensource.org", "apache.org", "choosealicense.com",
+    "keepachangelog.com", "contributor-covenant.org", "makeapullrequest.com",
+    "firstcontributions.github.io", "hacktoberfest.com", "buymeacoffee.com", "patreon.com",
+    "ko-fi.com", "fosstodon.org", "mastodon.social", "dub.sh", "bit.ly"
+  ],
+  "ai_keywords": [
+    "ai", "llm", "gpt", "gemini", "claude", "llama", "qwen", "mistral", "deepseek",
+    "model", "inference", "embedding", "chatbot", "agent", "speech", "voice", "tts",
+    "vision", "image gen", "video gen", "neural", "machine learning", "нейросет", "ии"
+  ]
+}

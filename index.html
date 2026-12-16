@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>БЕЗЛИМИТ — каталог сервисов, где ИИ дают бесплатно</title>
+  <meta name="description" content="Каталог сервисов, где нейросети доступны бесплатно или с щедрыми лимитами: OpenCode, GitHub Copilot Free, WorkBuddy AI, Gemini, Groq, Cerebras, OpenRouter, Qwen Code и ещё десятки.">
+  <meta name="theme-color" content="#f3eddf">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130f'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='40' font-weight='900' fill='%23f3eddf' text-anchor='middle'%3E*%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Тема применяется до первой отрисовки, чтобы не было вспышки */
+    (function () {
+      try {
+        var m = /[?&]theme=(ink|paper)/.exec(location.search);
+        var t = m ? m[1] : localStorage.getItem("bezlimit:theme");
+        if (t !== "ink" && t !== "paper") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "ink" : "paper";
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- SVG-спрайт: все иконки интерфейса -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8L12 3.6Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4.5v15M6 13.5l6 6 6-6"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3.5 7h3.2c1.6 0 3 .8 3.9 2.2l3 4.6c.9 1.4 2.3 2.2 3.9 2.2h3.5M3.5 17h3.2c1.6 0 3-.8 3.9-2.2l3-4.6c.9-1.4 2.3-2.2 3.9-2.2h3.5M18 4.5 20.5 7 18 9.5M18 13.5l2.5 2.5L18 18.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M15.5 5.5v-1a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4L12 4Z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5l-8.5 8.5M11 6H6.5A1.5 1.5 0 0 0 5 7.5v10A1.5 1.5 0 0 0 6.5 19h10a1.5 1.5 0 0 0 1.5-1.5V13"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol>
+  </svg>
+
+  <a class="skip" href="#catalog">Перейти к каталогу</a>
+
+  <!-- Бегущая строка -->
+  <div class="ticker" id="ticker" aria-hidden="true">
+    <div class="ticker__track" id="tickerTrack"></div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="БЕЗЛИМИТ — наверх">
+      <span class="brand__mark">БЕЗЛИМИТ<span class="brand__star">*</span></span>
+      <span class="brand__sub">каталог бесплатного ИИ</span>
+    </a>
+
+    <div class="search" role="search">
+      <svg class="icon search__icon"><use href="#i-search"/></svg>
+      <input id="search" class="search__input" type="search" placeholder="Сервис, модель, лимит…" aria-label="Поиск по каталогу" autocomplete="off" spellcheck="false">
+      <kbd class="search__kbd" aria-hidden="true">/</kbd>
+      <button id="searchClear" class="search__clear" type="button" aria-label="Очистить поиск" hidden>
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+
+    <div class="topbar__actions">
+      <button id="favToggle" class="icon-btn" type="button" aria-pressed="false" title="Показать только избранное">
+        <svg class="icon"><use href="#i-star"/></svg>
+        <span class="icon-btn__count" id="favCount">0</span>
+        <span class="sr-only">Только избранное</span>
+      </button>
+      <button id="themeToggle" class="icon-btn" type="button" title="Сменить тему" aria-label="Сменить тему">
+        <svg class="icon icon--sun"><use href="#i-sun"/></svg>
+        <svg class="icon icon--moon"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Герой -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__left">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          <span id="eyebrowText">Каталог · данные парсера живые</span>
+        </p>
+        <h1 class="hero__title" id="heroTitle">ИИ, который <em>не&nbsp;просит</em> денег<span class="hero__dot">.</span></h1>
+        <p class="hero__lead">
+          Сервисы, где нейросети дают бесплатно или с щедрыми лимитами: агенты для кода, чаты, API, GPU.
+          Собрано парсером, разложено по полочкам. Без карты, без подписки, без «первого месяца за рубль».
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#catalog">
+            Смотреть подборку
+            <svg class="icon"><use href="#i-arrow-down"/></svg>
+          </a>
+          <button class="btn btn--ghost" id="randomBtn" type="button">
+            <svg class="icon"><use href="#i-shuffle"/></svg>
+            Мне повезёт
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero__right" aria-label="Сводка по каталогу">
+        <div class="stats" id="stats"></div>
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="stamp__ring">
+            <defs><path id="stampPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <text><textPath href="#stampPath" startOffset="0">БЕЗ КАРТЫ · БЕЗ ПОДПИСКИ · БЕЗ ЛИМИТОВ · </textPath></text>
+          </svg>
+          <span class="stamp__core">*</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Выбор редакции -->
+    <section class="section featured" aria-labelledby="featuredTitle">
+      <header class="section__head">
+        <h2 id="featuredTitle"><span class="section__index">01</span>Выбор редакции</h2>
+        <p class="section__note">Максимум пользы за ноль рублей. Если начинать с чего-то одного — начинай отсюда.</p>
+      </header>
+      <div class="featured__grid" id="featuredGrid"></div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="section catalog" id="catalog" aria-labelledby="catalogTitle">
+      <header class="section__head">
+        <h2 id="catalogTitle"><span class="section__index">02</span>Весь каталог</h2>
+        <p class="section__note" id="resultInfo" aria-live="polite">Загрузка…</p>
+      </header>
+
+      <div class="catalog__layout">
+        <aside class="filters" aria-label="Фильтры и сортировка">
+          <div class="filters__group">
+            <h3 class="filters__title">Категории</h3>
+            <div class="catlist" id="categoryList" role="group" aria-label="Категории"></div>
+          </div>
+
+          <div class="filters__group">
+            <h3 class="filters__title">Условия</h3>
+            <label class="switch">
+              <input type="checkbox" id="fNoCard">
+              <span class="switch__track" aria-hidden="true"></span>
+              <span class="switch__label">Без карты</span>
+            </label>
+            <label class="switch">
+              <input type="checkbox" id="fNoSignup">
+              <span class="switch__track" aria-hidden="true"></span>
+              <span class="switch__label">Без регистрации</span>
+            </label>
+            <label class="switch">
+              <input type="checkbox" id="fGenerous">
+              <span class="switch__track" aria-hidden="true"></span>
+              <span class="switch__label">Очень щедрые (4–5)</span>
+            </label>
+          </div>
+
+          <div class="filters__group">
+            <h3 class="filters__title">Сортировка</h3>
+            <div class="select">
+              <select id="sort" aria-label="Сортировка">
+                <option value="generosity">По щедрости</option>
+                <option value="name">По названию</option>
+                <option value="category">По категории</option>
+              </select>
+              <svg class="icon"><use href="#i-arrow-down"/></svg>
+            </div>
+          </div>
+
+          <button class="link-btn" id="resetFilters" type="button">Сбросить всё</button>
+        </aside>
+
+        <div class="catalog__main">
+          <div class="cards" id="cards"></div>
+          <div class="empty" id="empty" hidden>
+            <p class="empty__mark" aria-hidden="true">*</p>
+            <h3 class="empty__title">Здесь пока пусто</h3>
+            <p class="empty__text" id="emptyText">Попробуй изменить запрос или сбросить фильтры — в каталоге точно есть что-то бесплатное.</p>
+            <button class="btn btn--solid" id="emptyReset" type="button">Сбросить фильтры</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Живые данные парсера -->
+    <section class="live" aria-labelledby="liveTitle">
+      <div class="live__inner">
+        <header class="section__head section__head--live">
+          <h2 id="liveTitle"><span class="section__index">03</span>Живые данные парсера</h2>
+          <p class="section__note" id="liveNote">Парсер сам сходил в открытые API и вытащил то, что бесплатно прямо сейчас.</p>
+        </header>
+
+        <div class="live__grid">
+          <article class="live__col">
+            <header class="live__head">
+              <h3>OpenRouter <span class="live__sfx">:free</span></h3>
+              <span class="live__badge" id="orCount">—</span>
+            </header>
+            <ul class="live__list" id="orList"></ul>
+            <footer class="live__foot">
+              <span id="orMeta">—</span>
+              <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener">Открыть список <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </footer>
+          </article>
+
+          <article class="live__col">
+            <header class="live__head">
+              <h3>OpenCode Zen <span class="live__sfx">free</span></h3>
+              <span class="live__badge" id="zenCount">—</span>
+            </header>
+            <ul class="live__list" id="zenList"></ul>
+            <footer class="live__foot">
+              <span id="zenMeta">—</span>
+              <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">Открыть список <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </footer>
+          </article>
+        </div>
+
+        <div class="live__howto">
+          <div>
+            <h3 class="live__howto-title">Обновить данные за 10 секунд</h3>
+            <p class="live__howto-text">Парсер перечитает каталог, сходит в оба API, проверит доступность сайтов и перезапишет <code>data/services.json</code> и <code>data/services.js</code>.</p>
+          </div>
+          <div class="code">
+            <code id="cmdText">python parser/parse.py</code>
+            <button class="copy-btn" id="copyCmd" type="button" data-copied="false">
+              <svg class="icon"><use href="#i-copy"/></svg><span>Копировать</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что нашёл бот -->
+    <section class="section bot" id="bot" aria-labelledby="botTitle">
+      <header class="section__head">
+        <h2 id="botTitle"><span class="section__index">04</span>Что нашёл бот</h2>
+        <p class="section__note" id="botNote">Бот обходит чужие каталоги бесплатных ИИ и сверяет их с нашей подборкой.</p>
+      </header>
+
+      <div class="bot__stats" id="botStats"></div>
+
+      <div class="bot__grid">
+        <article class="bot__col">
+          <h3 class="bot__col-title">Лента изменений <span class="bot__hint">— что нового с прошлых запусков</span></h3>
+          <ul class="feed" id="botNews"></ul>
+        </article>
+
+        <article class="bot__col">
+          <h3 class="bot__col-title">Кандидаты из внешних каталогов <span class="bot__hint">— их ещё нет в нашей подборке</span></h3>
+          <ul class="cands" id="botCandidates"></ul>
+        </article>
+      </div>
+
+      <div class="bot__sources" id="botSources" aria-label="Источники бота"></div>
+
+      <div class="bot__howto">
+        <div>
+          <h3 class="bot__howto-title">Запустить бота вручную</h3>
+          <p class="bot__howto-text">Бот перечитает внешние каталоги, сравнит с прошлым запуском (<code>bot/state.json</code>), найдёт новые бесплатные модели и сервисы и перепишет <code>data/updates.json</code> и <code>reports/latest.md</code>. На GitHub он запускается по расписанию через Actions и сам открывает Issue, если появилось что-то новое.</p>
+        </div>
+        <div class="code">
+          <code id="botCmdText">python bot/discover.py</code>
+          <button class="copy-btn" id="botCopy" type="button" data-copied="false">
+            <svg class="icon"><use href="#i-copy"/></svg><span>Копировать</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark">БЕЗЛИМИТ<span class="brand__star">*</span></span>
+        <p>Каталог сервисов, где ИИ дают бесплатно. Лимиты меняются каждую неделю — перед стартом заглядывай на сайт сервиса.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Как это работает</h4>
+          <p><code>parser/parse.py</code> — парсер на чистой стандартной библиотеке Python. Каталог — <code>parser/catalog.json</code>. Интерфейс — ванильные HTML/CSS/JS без сборки.</p>
+        </div>
+        <div>
+          <h4>Честно</h4>
+          <p>«Бесплатно» здесь не значит «безгранично»: у каждого сервиса свой подвох. Он указан в карточке — читай перед тем, как нести туда приватный код.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> БЕЗЛИМИТ</span>
+        <span id="footerStamp">—</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Карточка сервиса -->
+  <dialog class="detail" id="detail" aria-labelledby="detailName">
+    <div class="detail__panel" id="detailPanel"></div>
+  </dialog>
+
+  <script src="data/services.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1332 @@
+{
+  "version": 1,
+  "runs": 2,
+  "lastRun": "2026-12-16T23:30:06+02:00",
+  "lastSourceDiscovery": "2026-12-16T23:29:43+02:00",
+  "live": {
+    "openrouter": [
+      "google/gemma-4-26b-a4b-it:free",
+      "google/gemma-4-31b-it:free",
+      "liquid/lfm-3-1.7b:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nemotron-3.5-lightning:free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "recursive/flint-v1.1:free",
+      "scaledown/toolcall-fast:free",
+      "scaledown/toolcall:free",
+      "z-ai/glm-5.3:free",
+      "~recursive/flint-latest:free",
+      "~z-ai/glm-latest:free"
+    ],
+    "opencodeZen": [
+      "big-pickle",
+      "deepseek-v4.1-flash-free",
+      "flint-v1.1-free",
+      "hy4-flash-free",
+      "iceman-free",
+      "mimo-v2.6-flash-free",
+      "muse-ember-1.1-free",
+      "nemotron-3.5-lightning-free",
+      "nemotron-3.5-super-vl-free",
+      "subq-savant-1.4-free"
+    ]
+  },
+  "seen": {
+    "modelscope.cn": {
+      "name": "ModelScope",
+      "url": "https://modelscope.cn",
+      "desc": "33 бесплатных моделей · карта: registration · контекст 1M · Vision, Reasoning",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 33,
+        "card": "Registration",
+        "context": "1M",
+        "modalities": "Vision, Reasoning"
+      }
+    },
+    "platform.agnes-ai.com": {
+      "name": "Agnes AI",
+      "url": "https://platform.agnes-ai.com",
+      "desc": "6 бесплатных моделей · карта: no · контекст 256K · Multimodal",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 6,
+        "card": "No",
+        "context": "256K",
+        "modalities": "Multimodal"
+      }
+    },
+    "aionlabs.ai": {
+      "name": "Aion Labs",
+      "url": "https://www.aionlabs.ai",
+      "desc": "4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "128K",
+        "modalities": "Text, Reasoning"
+      }
+    },
+    "app.gonkabroker.com": {
+      "name": "Gonka Broker",
+      "url": "https://app.gonkabroker.com",
+      "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
+      "sources": [
+        "freellm-apis",
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "400K",
+        "modalities": "Multimodal"
+      }
+    },
+    "open.bigmodel.cn": {
+      "name": "Z AI (Zhipu AI)",
+      "url": "https://open.bigmodel.cn",
+      "desc": "4 бесплатных моделей · карта: no · контекст 200K · Multimodal",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 4,
+        "card": "No",
+        "context": "200K",
+        "modalities": "Multimodal"
+      }
+    },
+    "chutes.ai": {
+      "name": "Chutes.ai",
+      "url": "https://chutes.ai",
+      "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text, Reasoning",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "131K",
+        "modalities": "Text, Reasoning"
+      }
+    },
+    "glhf.chat": {
+      "name": "Glhf.chat",
+      "url": "https://glhf.chat",
+      "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text",
+      "sources": [
+        "freellm-apis",
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "131K",
+        "modalities": "Text"
+      }
+    },
+    "console.x.ai": {
+      "name": "Grok (xAI)",
+      "url": "https://console.x.ai",
+      "desc": "2 бесплатных моделей · карта: registration · контекст 131K · Text",
+      "sources": [
+        "freellm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 2,
+        "card": "Registration",
+        "context": "131K",
+        "modalities": "Text"
+      }
+    },
+    "cloud.siliconflow.cn": {
+      "name": "SiliconFlow",
+      "url": "https://cloud.siliconflow.cn",
+      "desc": "2 бесплатных моделей · карта: no · контекст 0 · Text",
+      "sources": [
+        "freellm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {
+        "freeModels": 2,
+        "card": "No",
+        "context": "0",
+        "modalities": "Text"
+      }
+    },
+    "9router.com": {
+      "name": "9Router",
+      "url": "https://9router.com/",
+      "desc": "Open-source gateway connecting 40+ providers with RTK token compression (2-4x reduction). One API key for all services. Free-tier routing to Kiro AI (~50 credits/mo: Claude 4.5 + GLM-5 + MiniMax), OpenCode Free (no auth), and Vertex AI ($30",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "ai21.com": {
+      "name": "AI21 Labs",
+      "url": "https://www.ai21.com/",
+      "desc": "$10 trial credits, valid for 7 days (not 3 months). Access to Jamba 1.5, Jamba 1.6, and other AI21 models. No credit card required to start.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "aider.chat": {
+      "name": "Aider",
+      "url": "https://aider.chat/",
+      "desc": "AI pair programming in the terminal. Edits code in your local git repo. Supports GPT, Claude, and local models. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "ainative.studio": {
+      "name": "AINative Studio",
+      "url": "https://ainative.studio/free-llm-api",
+      "desc": "Free tier ended (was 10M tokens/month). Now a $5/mo Hobbyist plan with a 3-day trial only. 84+ models (Llama, DeepSeek, Mistral, Qwen).",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "cn.aliyun.com": {
+      "name": "Alibaba DashScope",
+      "url": "https://cn.aliyun.com/product/bailian",
+      "desc": "Rebranded: DashScope → Alibaba Cloud Model Studio (Bailian). Free tier for new users (100M+ free tokens) on Qwen models via OpenAI-compatible API. (dashscope.aliyun.com now redirects to Bailian.)",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "aws.amazon.com": {
+      "name": "Amazon Bedrock",
+      "url": "https://aws.amazon.com/bedrock/",
+      "desc": "$200 AWS credits for new customers. Access to Llama, Mistral, Claude, Titan, and other foundation models via API.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "anakin.ai": {
+      "name": "Anakin.ai",
+      "url": "https://anakin.ai/",
+      "desc": "30 daily free credits for accessing multiple AI models. Web chat interface and API access. Supports GPT-4, Claude, and open-weight models.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "anyapi.ai": {
+      "name": "AnyAPI",
+      "url": "https://anyapi.ai/",
+      "desc": "15 free models — 400+ models with OpenAI-compatible API. Free tier: 100K tokens/day, unlimited users. Includes free and basic models. No credit card required.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "anythingllm.com": {
+      "name": "AnythingLLM",
+      "url": "https://anythingllm.com/",
+      "desc": "All-in-one desktop app for chatting with documents and models. Built-in RAG pipeline. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "arize.com": {
+      "name": "Arize AX",
+      "url": "https://arize.com/",
+      "desc": "AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents and applications. Free plan includes unlimited users and evals, 25k spans and 1GB ingestion per month, 15-day retention, and ",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "id.atom9.com": {
+      "name": "AxForge",
+      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DAGNz5YneVv0SPWw4I7yMpg%26nonce%3D-u-j_DRelS8VcOzbQvAd_A%26code_challenge%3D2IIlhPOftcWUd86Qct2wUHOP08kNfYCMkezKFickutU%26code_challenge_method%3DS256%26theme%3Ddark",
+      "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "bazaarlink.ai": {
+      "name": "BazaarLink",
+      "url": "https://bazaarlink.ai/",
+      "desc": "Free OpenAI-compatible API with auto:free routing to zero-cost models. No credit card, no trial expiry. 10 RPM, 130 req/day.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "big-agi.com": {
+      "name": "Big-AGI",
+      "url": "https://big-agi.com/",
+      "desc": "Feature-rich AI chat with personas, multi-model support, voice, and code execution. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "api.bfl.ai": {
+      "name": "Black Forest Labs",
+      "url": "https://api.bfl.ai/",
+      "desc": "2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "bolt.new": {
+      "name": "Bolt.new (StackBlitz)",
+      "url": "https://bolt.new/",
+      "desc": "Free tier for AI-powered full-stack web app development in browser.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "braintrustdata.com": {
+      "name": "Braintrust",
+      "url": "https://www.braintrustdata.com/",
+      "desc": "Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "api.oriper.com": {
+      "name": "Chat Oripe",
+      "url": "https://api.oriper.com/",
+      "desc": "Currently unreachable (HTTP 530). Previously offered free tokens via OpenAI-compatible API; service appears unavailable.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "askclair.ai": {
+      "name": "Clair",
+      "url": "https://askclair.ai/",
+      "desc": "Clinical AI Reference. Students have free access to the professional tool suite, which includes Open Search, Clinical Summary, Med Review, Drug Interactions, ICD-10 Codes, and Stewardship. Additionally, a free trial for the professional sui",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "claix.dev": {
+      "name": "Claix",
+      "url": "https://www.claix.dev/",
+      "desc": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "cloudcode.one": {
+      "name": "CloudCode.ONE",
+      "url": "https://cloudcode.one/",
+      "desc": "No free tier — credit-based ($2 to start). OpenAI and Anthropic-compatible API for coding agents. Powered by GLM-4.7-Flash.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "codebuff.com": {
+      "name": "CodeBuff",
+      "url": "https://www.codebuff.com/",
+      "desc": "CLI-based AI coding assistant that understands entire codebases. Multi-agent architecture, works with any model provider through natural language instructions.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "sourcegraph.com": {
+      "name": "Cody (Sourcegraph)",
+      "url": "https://sourcegraph.com/cody",
+      "desc": "Standalone Cody free tier discontinued (Jul 2025); sourcegraph.com/cody now redirects to docs and Sourcegraph is enterprise-only. No longer a free tier for individuals.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "comet.com": {
+      "name": "Comet Opik",
+      "url": "https://www.comet.com/site/products/opik/",
+      "desc": "Evaluate, test, and ship LLM applications across your dev and production lifecycles. #opensource",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "continue.dev": {
+      "name": "Continue.dev",
+      "url": "https://www.continue.dev/",
+      "desc": "Acquired by Cursor (Jun 2026); standalone product & cloud were shut down (data deleted Jul 15, 2026). OSS repo handed to the community under Apache 2.0 (last commit Jul 21, 2026). Open-source AI code assistant for VS Code and JetBrains. Git",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "coze.com": {
+      "name": "Coze (ByteDance)",
+      "url": "https://www.coze.com/",
+      "desc": "Rebranded (Sep 2026). Now positioned as an \"AI Agent Intelligent Office Platform\" (writing, PPT, web dev, design). The old \"free bot-building platform with API access to GPT-4o/Gemini 1.5 Pro\" pitch no longer matches the site; verify whethe",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "deepinfra.com": {
+      "name": "DeepInfra",
+      "url": "https://deepinfra.com/",
+      "desc": "No free tier. Their pricing page states you must add a card or pre-pay before you can use the service. Serverless inference for popular open-source models.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "evalship.com": {
+      "name": "evalship",
+      "url": "https://evalship.com",
+      "desc": "Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "fal.ai": {
+      "name": "Fal.ai",
+      "url": "https://fal.ai/",
+      "desc": "Fast, serverless platform supporting Llama, Flux, and Stable Diffusion models. Note: free starter credits are not prominently advertised (Sep 2026); verify whether new accounts still receive credits. Pay-as-you-go beyond any free tier.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "fireworks.ai": {
+      "name": "Fireworks AI",
+      "url": "https://fireworks.ai/",
+      "desc": "No free models; ~$1 signup credit only. Optimized for low latency on open-source models.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "free.ai": {
+      "name": "Free.ai",
+      "url": "https://free.ai/developer/",
+      "desc": "400+ AI tools via a single OpenAI-compatible API. Free tier: 30,000 free tokens/day on self-hosted models plus 1,000 requests/month (60 RPM), no credit card required. Chat, image, video, music, voice, OCR, translation.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "freeaiapikey.com": {
+      "name": "FreeAIapikey",
+      "url": "https://freeaiapikey.com",
+      "desc": "100K free tokens daily — OpenAI-compatible gateway with GPT-5.5, GPT-5.6 Sol, GPT-6 Sol, GPT-6 Astra, Claude Opus 4.7/4.8/5/5.5, and Sonnet 5. No credit card, 9 models. $2 free credit on signup.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "futureagi.com": {
+      "name": "Future AGI",
+      "url": "https://futureagi.com",
+      "desc": "Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simula",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "gonkabroker.com": {
+      "name": "Gonka Broker",
+      "url": "https://gonkabroker.com/",
+      "desc": "OpenAI-compatible API for open-source models served over the decentralized Gonka.ai GPU network. 1M+ free tokens monthly. Easy integration with many AI tools.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "goose-docs.ai": {
+      "name": "Goose",
+      "url": "https://goose-docs.ai/",
+      "desc": "Open-source CLI agent for complex software engineering tasks. Extensible plugin system. Built by Block/Square. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "nomic.ai": {
+      "name": "GPT4All",
+      "url": "https://www.nomic.ai/gpt4all",
+      "desc": "Unmaintained — last commit May 2025 (last release Feb 2025). Privacy-focused local chatbot. Runs on consumer hardware. Built-in model browser. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "hyperbolic.ai": {
+      "name": "Hyperbolic",
+      "url": "https://www.hyperbolic.ai/",
+      "desc": "Open-access AI cloud with affordable inference. Pay-as-you-go GPU compute (payment method required). Note: free trial credits for new accounts are no longer prominently advertised (Sep 2026); verify in-account before relying on a free tier.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "inpherio.co.uk": {
+      "name": "Inpherio",
+      "url": "https://inpherio.co.uk/register",
+      "desc": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPU",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "jan.ai": {
+      "name": "Jan",
+      "url": "https://www.jan.ai/",
+      "desc": "Open-source ChatGPT alternative for desktop. Built-in model downloader, local API server. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "platform.kimi.com": {
+      "name": "Kimi API (Moonshot)",
+      "url": "https://platform.kimi.com/",
+      "desc": "Free tier no longer shown on the platform (Sep 2026). New-account free tier and Kimi K2.5 (128K) are gone from the site; catalog is now K3 / K2.7 Code / K2.6 with per-token pricing. Verify in your browser before relying on free access. Open",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "langfuse.com": {
+      "name": "Langfuse",
+      "url": "https://langfuse.com/",
+      "desc": "Open-source LLM engineering platform that helps teams collaboratively debug, analyze, and iterate on their LLM applications. Free forever plan includes 50k observations per month and all platform features. #opensource",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "langwatch.ai": {
+      "name": "LangWatch",
+      "url": "https://langwatch.ai",
+      "desc": "A LLMOps platform helping AI teams measure, monitor, and optimize LLM applications for reliability, cost-efficiency, and performance. With a powerful DSPy component, we enable seamless collaboration between engineers and non-technical teams",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "latitude.so": {
+      "name": "Latitude",
+      "url": "https://latitude.so",
+      "desc": "Open-source (MIT) LLM observability and evaluation platform to trace, monitor, and evaluate AI agents in production. Free Starter plan includes 20K credits/month, 30-day data retention, and unlimited seats. #opensource",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "librechat.ai": {
+      "name": "LibreChat",
+      "url": "https://www.librechat.ai/",
+      "desc": "Open-source ChatGPT clone supporting 40+ providers, multi-user, plugins, and RAG. Note: company acquired by ClickHouse; repo actively maintained (last commit Sep 2026). Repo has moved to the LibreChat-AI org — the old danny-avila link redir",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "litellm.ai": {
+      "name": "LiteLLM",
+      "url": "https://litellm.ai/",
+      "desc": "Python-based proxy unifying 100+ LLMs behind a single API. Spend tracking, virtual keys, production-ready. MIT license. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "llamacoder.together.ai": {
+      "name": "Llama Coder (Nutlope)",
+      "url": "https://llamacoder.together.ai/",
+      "desc": "Free AI code generation tool. Generate entire apps from prompts.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "llamaedge.com": {
+      "name": "LlamaEdge",
+      "url": "https://llamaedge.com/",
+      "desc": "Lightweight inference framework for edge devices. OpenAI-compatible API for open-source models. Runs on WasmEdge for portability. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "lobehub.com": {
+      "name": "Lobe Chat",
+      "url": "https://lobehub.com/",
+      "desc": "Multi-agent orchestration platform with plugin system and multi-provider support. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "localai.io": {
+      "name": "LocalAI",
+      "url": "https://localai.io/",
+      "desc": "Drop-in OpenAI API replacement. Run models locally with an OpenAI-compatible API. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "longcat.chat": {
+      "name": "LongCat AI",
+      "url": "https://longcat.chat/",
+      "desc": "Free API for LongCat open-weight models. One-time 10M token grant after signup + KYC. Free cached tokens. OpenAI-compatible. MIT license.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "lumenfall.ai": {
+      "name": "Lumenfall.ai",
+      "url": "https://lumenfall.ai/",
+      "desc": "AI media gateway providing unified access to leading image generation models via an OpenAI-compatible API. The platform itself is free to use with zero markup and no subscription fee. Inference costs for most models are billed at provider p",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "getmaxim.ai": {
+      "name": "Maxim",
+      "url": "https://www.getmaxim.ai",
+      "desc": "An LLM evaluation and observability platform with agent simulation and prompt playground. Free tier offers 10k monthly logs, access to prompt playground, simulations and evaluations via BYOK.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "mediaworkbench.ai": {
+      "name": "Mediaworkbench.ai",
+      "url": "https://mediaworkbench.ai",
+      "desc": "MediaWorkbench.ai offers 100,000 free words for Azure OpenAI, DeepSeek, and Google Gemini models, enabling users to access powerful tools for code generation, deep research, and image creation.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "azure.microsoft.com": {
+      "name": "Microsoft Foundry (Azure)",
+      "url": "https://azure.microsoft.com/en-us/products/ai-foundry/",
+      "desc": "$200 free trial credits (30 days). Access GPT-4o, Llama, Mistral, Phi, and other models via Azure's unified AI platform.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "marketplace.visualstudio.com": {
+      "name": "Microsoft Foundry Toolkit for VS Code",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio",
+      "desc": "VS Code extension to browse, test, fine-tune, and deploy models locally. Integrates ONNX and llama.cpp.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "nebius.com": {
+      "name": "Nebius AI",
+      "url": "https://nebius.com/",
+      "desc": "Note: Free trial suspended July 13, 2026. Now steers new users to a ~$1 trial credit via Nebius Token Factory (formerly AI Studio), with a $25 minimum deposit for paid usage. Fast inference on NVIDIA H100 infrastructure.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "novita.ai": {
+      "name": "Novita AI",
+      "url": "https://novita.ai/",
+      "desc": "Free credits for testing 100+ models including Llama, Qwen, DeepSeek, and Mistral. OpenAI-compatible API with competitive pricing beyond the free tier.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "console.nscale.com": {
+      "name": "Nscale",
+      "url": "https://console.nscale.com/",
+      "desc": "2 free models — Free tier (registration only) with Llama 3.3 70B and DeepSeek-R1-Distill-70B. 128K context. OpenAI-compatible.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "getoffgridai.co": {
+      "name": "Off Grid AI Desktop",
+      "url": "https://getoffgridai.co/",
+      "desc": "Private desktop app for macOS, Windows and Linux: chat with local GGUF models, generate images and video, search your files, use MCP tools, Whisper speech-to-text, and an OpenAI-compatible local API. No account. AGPL-3.0 core is free; optio",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "omniroute.online": {
+      "name": "OmniRoute",
+      "url": "https://omniroute.online/",
+      "desc": "Full-stack AI gateway with 250+ providers, 90+ free. TypeScript, runs on Web/Desktop/Android. Prompt compression, 3-level proxy for geo restrictions. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "onomeo.com": {
+      "name": "onomeo",
+      "url": "https://onomeo.com/",
+      "desc": "Onomeo gives you one key for dozens of AI models. Plug it right into tools like Cline, SillyTavern, or Open WebUI using standard OpenAI format. 35 models are completely free (60 requests / 5 hrs per user, pooled at 450 / 5 hrs across all us",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "openwebui.com": {
+      "name": "Open WebUI",
+      "url": "https://openwebui.com/",
+      "desc": "Feature-rich ChatGPT-like interface for Ollama and OpenAI-compatible backends. RAG, image generation, multi-user. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "openhands.dev": {
+      "name": "OpenHands",
+      "url": "https://www.openhands.dev/",
+      "desc": "Autonomous AI software engineer. Navigates file systems, runs shell commands, tests code in browser. Self-hostable. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "orcarouter.ai": {
+      "name": "OrcaRouter",
+      "url": "https://www.orcarouter.ai/offers",
+      "desc": "4 free models — DeepSeek V4 Pro, DeepSeek V4 Flash, Qwen3.8 27B, and Tencent Hy3 at $0 per token, plus an orcarouter/free alias that auto-routes across the free lineup. OpenAI-, Anthropic-, and Gemini-compatible endpoints. No credit card an",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "orz.md": {
+      "name": "Pagekin",
+      "url": "https://www.orz.md/en/ai-novel-writer/",
+      "desc": "GPL-3.0 desktop writing assistant for long-form fiction, with chapter-specific story context and support for local Ollama models. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "pi.dev": {
+      "name": "Pi",
+      "url": "https://pi.dev/",
+      "desc": "Open-source terminal AI coding agent with a unified multi-provider API. Model-agnostic, supports OpenAI, Anthropic, Google, and any OpenAI-compatible endpoint. Extensible plugin architecture. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "poe.com": {
+      "name": "Poe (Quora)",
+      "url": "https://poe.com/",
+      "desc": "Free tier changed over time; link check returned HTTP 403 (may block automation). Previously reported reduction (~300 compute points/day); verify in your browser before relying on exact numbers.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "portkey.ai": {
+      "name": "Portkey AI Gateway",
+      "url": "https://portkey.ai/",
+      "desc": "Production guardrails and routing for AI apps. Hybrid open-source (community) and managed (enterprise) tiers. GitHub",
+      "sources": [
+        "awesome-free-models",
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "quock.app": {
+      "name": "Quock",
+      "url": "https://www.quock.app/?utm_source=awesome-free-models&utm_medium=github&utm_campaign=quock",
+      "desc": "Free, open-source iPhone app for chatting with Ollama Cloud models, works with the free Ollama Cloud plan. Streaming replies, image and file attachments, web search. MIT. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "replicate.com": {
+      "name": "Replicate",
+      "url": "https://replicate.com/",
+      "desc": "Limited free runs on select \"Try for Free\" models, no credit card required; then prepaid pay-as-you-go.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "reportgpt.app": {
+      "name": "ReportGPT",
+      "url": "https://ReportGPT.app",
+      "desc": "AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "requesty.ai": {
+      "name": "Requesty",
+      "url": "https://www.requesty.ai/free-models",
+      "desc": "Free AI API with 200 requests/day. Works with Claude Code, Cline, Cursor. No credit card. OpenAI-compatible.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "respan.ai": {
+      "name": "Respan",
+      "url": "https://www.respan.ai/",
+      "desc": "LLM observability and gateway with one format for 200+ models. The free plan includes 100,000 logs, 1,000 scores, five datasets, two evaluators and ten prompts per month, with no credit card required.",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "runcrate.ai": {
+      "name": "Runcrate",
+      "url": "https://www.runcrate.ai/auth/login?redirectTo=%2Fdashboard%2Fapi-keys",
+      "desc": "Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 ",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "runpod.io": {
+      "name": "RunPod",
+      "url": "https://www.runpod.io/",
+      "desc": "Free credits for serverless GPU inference. Deploy open-weight models as serverless endpoints. Supports Llama, Qwen, DeepSeek, and more.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "siliconflow.cn": {
+      "name": "SiliconFlow",
+      "url": "https://siliconflow.cn/",
+      "desc": "15+ free models — Chinese platform with a large free tier: Qwen-Image, Hunyuan-MT-7B, BGE-M3, bge-reranker-v2-m3, and others listed at ¥0. No credit card required.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "account.siliconflow.cn": {
+      "name": "SiliconFlow",
+      "url": "https://account.siliconflow.cn/zh/login?redirect=https%3A%2F%2Fcloud.siliconflow.cn%2Faccount%2Fak%3F",
+      "desc": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid. [^9]",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "tabbyml.com": {
+      "name": "Tabby",
+      "url": "https://www.tabbyml.com/",
+      "desc": "Self-hosted AI coding assistant with no dependency on external services. GitHub",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "telemetry.dev": {
+      "name": "telemetry.dev",
+      "url": "https://telemetry.dev",
+      "desc": "Observability for AI/LLM apps built on OpenTelemetry. Traces model calls and tool steps with tokens, cost, latency and errors; send OTLP over HTTP from any language or use the TypeScript SDKs. Free plan includes 10,000 spans/month, 7-day re",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "together.ai": {
+      "name": "Together AI",
+      "url": "https://www.together.ai/",
+      "desc": "Mostly paid, but at least one model is genuinely $0: Ternary Bonsai 27B is listed at $0.00 input / $0.00 output. Everything else is per-token, and a minimum credit purchase is typically required. Fast inference on many open-source models.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "transcript.lol": {
+      "name": "Transcript LOL",
+      "url": "https://transcript.lol/",
+      "desc": "Converts audio or video to text using AI. Generates summaries and other insights using LLMs. The free tier includes 2 transcriptions per day. You can upload files, record voice notes, or use links from YouTube, Instagram etc. The free versi",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "typesafe.ai": {
+      "name": "TypeSafe (Jev)",
+      "url": "https://typesafe.ai/",
+      "desc": "Structured decision models (System One family) that return a typed choice instead of free-form text, for routing and classification inside applications. Free output tokens on OpenRouter (typesafe/jev-latest); 32K context.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "vaaya.ai": {
+      "name": "Vaaya",
+      "url": "https://vaaya.ai/signup?return_to=%2Ffree-llm-api%2Fkey",
+      "desc": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old. [^19]",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "vercel.com": {
+      "name": "Vercel AI Gateway",
+      "url": "https://vercel.com/ai",
+      "desc": "$5/month free credits for the AI Gateway. Proxy and cache requests across multiple LLM providers. SDK is open-source and free.",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "weflayr.com": {
+      "name": "Weflayr",
+      "url": "https://weflayr.com/",
+      "desc": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use yo",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "zenable.io": {
+      "name": "Zenable",
+      "url": "https://zenable.io",
+      "desc": "Instantly auto-fix outputs from tools like Cursor, Windsurf, and Copilot to meet your company's quality and compliance standards using guardrails built with Policy as Code. The free tier includes 100 tools calls per day to the MCP server an",
+      "sources": [
+        "free-for-dev"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    },
+    "zerolimitai.com": {
+      "name": "ZeroLimitAI",
+      "url": "https://www.zerolimitai.com/developers",
+      "desc": "Free tier is only a 3-day trial; permanent access is a one-time $99 \"Lifetime\" purchase. OpenAI-compatible (model: \"auto\" auto-routes to the best free model). No subscriptions. 30-day money-back guarantee. Site intermittently returns HTTP 4",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "meta": {}
+    }
+  },
+  "providers": {
+    "agnes ai": {
+      "name": "Agnes AI",
+      "freeModels": 6,
+      "card": "No",
+      "context": "256K",
+      "updated": "2026-12-16"
+    },
+    "aion labs": {
+      "name": "Aion Labs",
+      "freeModels": 4,
+      "card": "No",
+      "context": "128K",
+      "updated": "2026-12-16"
+    },
+    "chutes ai": {
+      "name": "Chutes.ai",
+      "freeModels": 2,
+      "card": "No",
+      "context": "131K",
+      "updated": "2026-12-16"
+    },
+    "cloudflare workers ai": {
+      "name": "Cloudflare Workers AI",
+      "freeModels": 25,
+      "card": "No",
+      "context": "256K",
+      "updated": "2026-12-16"
+    },
+    "cohere": {
+      "name": "Cohere",
+      "freeModels": 10,
+      "card": "No",
+      "context": "256K",
+      "updated": "2026-12-16"
+    },
+    "glhf chat": {
+      "name": "Glhf.chat",
+      "freeModels": 2,
+      "card": "No",
+      "context": "131K",
+      "updated": "2026-12-16"
+    },
+    "gonka broker": {
+      "name": "Gonka Broker",
+      "freeModels": 4,
+      "card": "No",
+      "context": "400K",
+      "updated": "2026-12-16"
+    },
+    "grok xai": {
+      "name": "Grok (xAI)",
+      "freeModels": 2,
+      "card": "Registration",
+      "context": "131K",
+      "updated": "2026-12-16"
+    },
+    "groq": {
+      "name": "Groq",
+      "freeModels": 9,
+      "card": "No",
+      "context": "131K",
+      "updated": "2026-12-16"
+    },
+    "kilo code": {
+      "name": "Kilo Code",
+      "freeModels": 18,
+      "card": "No",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "llm7 io": {
+      "name": "LLM7.io",
+      "freeModels": 11,
+      "card": "No",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "mistral ai": {
+      "name": "Mistral AI",
+      "freeModels": 10,
+      "card": "No",
+      "context": "256K",
+      "updated": "2026-12-16"
+    },
+    "modelscope": {
+      "name": "ModelScope",
+      "freeModels": 33,
+      "card": "Registration",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "nvidia nim": {
+      "name": "NVIDIA NIM",
+      "freeModels": 85,
+      "card": "Phone verification",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "ollama cloud": {
+      "name": "Ollama Cloud",
+      "freeModels": 2,
+      "card": "No",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "opencode zen": {
+      "name": "OpenCode Zen",
+      "freeModels": 20,
+      "card": "Registration",
+      "context": "4M",
+      "updated": "2026-12-16"
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "freeModels": 25,
+      "card": "",
+      "context": "1M",
+      "updated": "2026-12-16"
+    },
+    "ovhcloud ai endpoints": {
+      "name": "OVHcloud AI Endpoints",
+      "freeModels": 8,
+      "card": "No",
+      "context": "262K",
+      "updated": "2026-12-16"
+    },
+    "siliconflow": {
+      "name": "SiliconFlow",
+      "freeModels": 2,
+      "card": "No",
+      "context": "0",
+      "updated": "2026-12-16"
+    },
+    "z ai zhipu ai": {
+      "name": "Z AI (Zhipu AI)",
+      "freeModels": 4,
+      "card": "No",
+      "context": "200K",
+      "updated": "2026-12-16"
+    }
+  },
+  "statuses": {
+    "opencode": 200,
+    "openrouter": 200,
+    "cerebras": 200,
+    "workbuddy": 200,
+    "antigravity": 200,
+    "kiro": 200,
+    "github-copilot": 200,
+    "qwen-code": 200,
+    "antigravity-cli": 200,
+    "cursor": 200,
+    "cline": 200,
+    "google-ai-studio": 200,
+    "deepseek": 202,
+    "qwen-chat": 200,
+    "windsurf": 200,
+    "groq": 200,
+    "chatgpt": 200,
+    "mistral": 200,
+    "le-chat": 403,
+    "gemini-app": 200,
+    "duckduckgo-ai": 200,
+    "claude-free": 403,
+    "copilot-ms": 200,
+    "gigachat": 200,
+    "kilo-code": 200,
+    "kaggle": 200,
+    "nvidia-nim": 200,
+    "lm-studio": 200,
+    "ollama": 200,
+    "cloudflare": 200,
+    "trae": 200,
+    "huggingface": 200,
+    "codespaces": 200,
+    "pollinations": 200,
+    "colab": 200,
+    "llm7": 200,
+    "ovh": 200,
+    "zai": 200,
+    "kimi": 200,
+    "cohere": 200,
+    "sambanova": 200
+  },
+  "autoSources": [],
+  "history": [
+    {
+      "at": "2026-12-16T23:29:54+02:00",
+      "type": "run",
+      "text": "Базовый срез: источников 4/4, кандидатов 95, моделей OpenRouter 13 / Zen 10"
+    }
+  ],
+  "lastIssueFingerprint": ""
+}
