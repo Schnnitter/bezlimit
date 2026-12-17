@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:44:12+00:00",
-  "run": 3,
+  "generatedAt": "2026-12-17T12:16:10+00:00",
+  "run": 4,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
@@ -136,8 +136,7 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models",
-        "mnfst-free-llm-apis"
+        "awesome-free-models"
       ],
       "isNew": false,
       "meta": {
