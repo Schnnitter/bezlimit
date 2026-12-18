@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:16:10+00:00",
-  "run": 4,
+  "generatedAt": "2026-12-18T11:54:48+00:00",
+  "run": 5,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
@@ -58,7 +58,7 @@
       "name": "ModelScope",
       "url": "https://modelscope.cn",
       "domain": "modelscope.cn",
-      "desc": "33 бесплатных моделей · карта: registration · контекст 1M · Vision, Reasoning",
+      "desc": "35 бесплатных моделей · карта: registration · контекст 1M · Multimodal",
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
@@ -67,10 +67,10 @@
       ],
       "isNew": false,
       "meta": {
-        "freeModels": 33,
+        "freeModels": 35,
         "card": "Registration",
         "context": "1M",
-        "modalities": "Vision, Reasoning"
+        "modalities": "Multimodal"
       }
     },
     {
@@ -99,8 +99,7 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models",
-        "mnfst-free-llm-apis"
+        "awesome-free-models"
       ],
       "isNew": false,
       "meta": {
@@ -117,8 +116,7 @@
       "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
       "source": "freellm-apis",
       "sources": [
-        "freellm-apis",
-        "mnfst-free-llm-apis"
+        "freellm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -136,7 +134,8 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models"
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -301,9 +300,21 @@
       "meta": {}
     }
   ],
-  "providerChanges": [],
+  "providerChanges": [
+    {
+      "name": "ModelScope",
+      "field": "freeModels",
+      "from": 33,
+      "to": 35
+    }
+  ],
   "statusChanges": [],
   "history": [
+    {
+      "at": "2026-12-18T11:54:48+00:00",
+      "type": "provider_change",
+      "text": "ModelScope: бесплатных моделей 33 → 35"
+    },
     {
       "at": "2026-12-16T23:29:54+02:00",
       "type": "run",

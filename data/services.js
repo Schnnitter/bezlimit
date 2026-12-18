@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-17T12:16:00+00:00",
+  "generatedAt": "2026-12-18T11:54:38+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1766,7 +1766,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-17T12:15:57+00:00",
+      "fetchedAt": "2026-12-18T11:54:36+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1845,50 +1845,50 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-17T12:15:57+00:00",
+      "fetchedAt": "2026-12-18T11:54:36+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
     "openrouter": 200,
-    "google-ai-studio": 200,
+    "antigravity": 200,
     "kiro": 200,
     "antigravity-cli": 200,
-    "antigravity": 200,
-    "groq": 200,
     "cerebras": 200,
-    "github-copilot": 200,
+    "groq": 200,
+    "google-ai-studio": 200,
     "deepseek": 202,
     "cursor": 200,
-    "qwen-code": 200,
+    "github-copilot": 200,
     "windsurf": 200,
     "cline": 200,
+    "workbuddy": 200,
+    "qwen-code": 200,
+    "gemini-app": 200,
+    "kilo-code": 200,
     "copilot-ms": 200,
+    "trae": 200,
     "claude-free": 403,
-    "qwen-chat": 200,
     "duckduckgo-ai": 200,
     "chatgpt": 200,
-    "gemini-app": 200,
+    "qwen-chat": 200,
     "colab": 200,
-    "trae": 200,
     "kaggle": 200,
-    "ollama": 200,
     "nvidia-nim": 200,
-    "kilo-code": 200,
     "cloudflare": 200,
     "lm-studio": 200,
-    "le-chat": 403,
-    "mistral": 200,
-    "codespaces": 200,
-    "workbuddy": 200,
+    "ollama": 200,
     "huggingface": 200,
     "pollinations": 200,
     "llm7": 200,
+    "codespaces": 200,
     "sambanova": 200,
+    "le-chat": 403,
     "cohere": 200,
     "zai": 200,
     "gigachat": 200,
+    "mistral": 200,
     "kimi": 200,
     "ovh": 200
   },
@@ -1904,8 +1904,8 @@ window.BEZLIMIT_DATA = {
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-17T12:16:10+00:00",
-    "run": 4,
+    "generatedAt": "2026-12-18T11:54:48+00:00",
+    "run": 5,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
@@ -1963,7 +1963,7 @@ window.BEZLIMIT_DATA = {
         "name": "ModelScope",
         "url": "https://modelscope.cn",
         "domain": "modelscope.cn",
-        "desc": "33 бесплатных моделей · карта: registration · контекст 1M · Vision, Reasoning",
+        "desc": "35 бесплатных моделей · карта: registration · контекст 1M · Multimodal",
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
@@ -1972,10 +1972,10 @@ window.BEZLIMIT_DATA = {
         ],
         "isNew": false,
         "meta": {
-          "freeModels": 33,
+          "freeModels": 35,
           "card": "Registration",
           "context": "1M",
-          "modalities": "Vision, Reasoning"
+          "modalities": "Multimodal"
         }
       },
       {
@@ -2004,8 +2004,7 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models",
-          "mnfst-free-llm-apis"
+          "awesome-free-models"
         ],
         "isNew": false,
         "meta": {
@@ -2022,8 +2021,7 @@ window.BEZLIMIT_DATA = {
         "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
         "source": "freellm-apis",
         "sources": [
-          "freellm-apis",
-          "mnfst-free-llm-apis"
+          "freellm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2041,7 +2039,8 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models"
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2206,9 +2205,21 @@ window.BEZLIMIT_DATA = {
         "meta": {}
       }
     ],
-    "providerChanges": [],
+    "providerChanges": [
+      {
+        "name": "ModelScope",
+        "field": "freeModels",
+        "from": 33,
+        "to": 35
+      }
+    ],
     "statusChanges": [],
     "history": [
+      {
+        "at": "2026-12-18T11:54:48+00:00",
+        "type": "provider_change",
+        "text": "ModelScope: бесплатных моделей 33 → 35"
+      },
       {
         "at": "2026-12-16T23:29:54+02:00",
         "type": "run",
