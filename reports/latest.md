@@ -1,21 +1,21 @@
-# БЕЗЛИМИТ-бот — отчёт от 18 декабря 2026, 11:54
+# БЕЗЛИМИТ-бот — отчёт от 19 декабря 2026, 11:25
 
-Прогон №5 · источников: 4/4 · кандидатов во внешних каталогах: 95 (новых: 0) · OpenRouter :free: 13 · OpenCode Zen: 10
+Прогон №6 · источников: 4/4 · кандидатов во внешних каталогах: 96 (новых: 1) · OpenRouter :free: 14 · OpenCode Zen: 10
 
 ## Новые бесплатные модели
-- новых моделей с прошлого запуска нет
+- **Prime Intellect: INTELLECT-4** — OpenRouter :free (контекст 1M)
 
 ## Новые сервисы во внешних каталогах (в нашем каталоге их ещё нет)
-- новых кандидатов нет
+- **[CLōD](https://app.clod.io/)** — Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20] _(источник: mnfst-free-llm-apis)_
 
 ## Изменились лимиты у провайдеров
-- ModelScope: бесплатных моделей 33 → 35
+- OpenRouter: бесплатных моделей 25 → 26
 
 ## Кандидаты, которых нет в нашем каталоге (топ)
 - [ModelScope](https://modelscope.cn) — 35 бесплатных моделей · карта: registration · контекст 1M · Multimodal _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
 - [Agnes AI](https://platform.agnes-ai.com) — 6 бесплатных моделей · карта: no · контекст 256K · Multimodal _( freellm-apis, awesome-free-models )_
-- [Aion Labs](https://www.aionlabs.ai) — 4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning _( freellm-apis, awesome-free-models )_
-- [Gonka Broker](https://app.gonkabroker.com) — 4 бесплатных моделей · карта: no · контекст 400K · Multimodal _( freellm-apis )_
+- [Aion Labs](https://www.aionlabs.ai) — 4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
+- [Gonka Broker](https://app.gonkabroker.com) — 4 бесплатных моделей · карта: no · контекст 400K · Multimodal _( freellm-apis, mnfst-free-llm-apis )_
 - [Z AI (Zhipu AI)](https://open.bigmodel.cn) — 4 бесплатных моделей · карта: no · контекст 200K · Multimodal _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
 - [Chutes.ai](https://chutes.ai) — 2 бесплатных моделей · карта: no · контекст 131K · Text, Reasoning _( freellm-apis, awesome-free-models )_
 - [Glhf.chat](https://glhf.chat) — 2 бесплатных моделей · карта: no · контекст 131K · Text _( freellm-apis, awesome-free-models )_
@@ -35,7 +35,7 @@
 |---|---|---|---|
 | [awesome-freellm-apis (freellm.net)](https://github.com/open-free-llm-api/awesome-freellm-apis) | 21 | 0 | ок |
 | [awesome-free-models (12britz)](https://github.com/12britz/awesome-free-models) | 118 | 0 | ок |
-| [awesome-free-llm-apis (mnfst)](https://github.com/mnfst/awesome-free-llm-apis) | 18 | 0 | ок |
+| [awesome-free-llm-apis (mnfst)](https://github.com/mnfst/awesome-free-llm-apis) | 19 | 1 | ок |
 | [free-for-dev (ripienaar)](https://github.com/ripienaar/free-for-dev) | 24 | 0 | ок |
 
 ---

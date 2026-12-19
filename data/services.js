@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-18T11:54:38+00:00",
+  "generatedAt": "2026-12-19T11:24:55+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1684,8 +1684,14 @@ window.BEZLIMIT_DATA = {
   "live": {
     "openrouter": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "models": [
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4",
+          "provider": "prime-intellect",
+          "context": 1048576
+        },
         {
           "id": "z-ai/glm-5.3:free",
           "name": "Z.ai: GLM 5.3",
@@ -1766,7 +1772,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-18T11:54:36+00:00",
+      "fetchedAt": "2026-12-19T11:24:52+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1845,52 +1851,52 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-18T11:54:36+00:00",
+      "fetchedAt": "2026-12-19T11:24:52+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
-    "openrouter": 200,
-    "antigravity": 200,
-    "kiro": 200,
-    "antigravity-cli": 200,
     "cerebras": 200,
+    "kiro": 200,
+    "antigravity": 200,
+    "antigravity-cli": 200,
+    "openrouter": 200,
     "groq": 200,
     "google-ai-studio": 200,
-    "deepseek": 202,
     "cursor": 200,
     "github-copilot": 200,
-    "windsurf": 200,
-    "cline": 200,
-    "workbuddy": 200,
-    "qwen-code": 200,
-    "gemini-app": 200,
-    "kilo-code": 200,
-    "copilot-ms": 200,
     "trae": 200,
-    "claude-free": 403,
+    "qwen-code": 200,
+    "windsurf": 200,
+    "copilot-ms": 200,
     "duckduckgo-ai": 200,
+    "claude-free": 403,
+    "gemini-app": 200,
+    "cline": 200,
     "chatgpt": 200,
+    "deepseek": 202,
+    "kilo-code": 200,
     "qwen-chat": 200,
-    "colab": 200,
     "kaggle": 200,
+    "ollama": 200,
     "nvidia-nim": 200,
     "cloudflare": 200,
-    "lm-studio": 200,
-    "ollama": 200,
-    "huggingface": 200,
-    "pollinations": 200,
-    "llm7": 200,
+    "workbuddy": 200,
     "codespaces": 200,
-    "sambanova": 200,
+    "huggingface": 200,
+    "colab": 200,
+    "lm-studio": 200,
+    "pollinations": 200,
+    "mistral": 200,
     "le-chat": 403,
+    "llm7": 200,
     "cohere": 200,
+    "sambanova": 200,
     "zai": 200,
     "gigachat": 200,
-    "mistral": 200,
-    "kimi": 200,
-    "ovh": 200
+    "ovh": 200,
+    "kimi": 200
   },
   "stats": {
     "services": 41,
@@ -1898,23 +1904,23 @@ window.BEZLIMIT_DATA = {
     "noCard": 41,
     "noSignup": 8,
     "featured": 9,
-    "openrouterFree": 13,
+    "openrouterFree": 14,
     "zenFree": 10,
     "checkedOnline": 39,
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-18T11:54:48+00:00",
-    "run": 5,
+    "generatedAt": "2026-12-19T11:25:04+00:00",
+    "run": 6,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
-      "candidatesTotal": 95,
-      "candidatesNew": 0,
+      "candidatesTotal": 96,
+      "candidatesNew": 1,
       "knownHits": 22,
-      "seenTotal": 95,
-      "orFree": 13,
+      "seenTotal": 96,
+      "orFree": 14,
       "zenFree": 10
     },
     "sources": [
@@ -1941,8 +1947,8 @@ window.BEZLIMIT_DATA = {
         "title": "awesome-free-llm-apis (mnfst)",
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
         "ok": true,
-        "entries": 18,
-        "newCount": 0,
+        "entries": 19,
+        "newCount": 1,
         "error": null
       },
       {
@@ -1955,9 +1961,25 @@ window.BEZLIMIT_DATA = {
         "error": null
       }
     ],
-    "newModels": [],
+    "newModels": [
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4",
+        "source": "OpenRouter :free",
+        "context": 1048576
+      }
+    ],
     "removedModels": [],
-    "newCandidates": [],
+    "newCandidates": [
+      {
+        "name": "CLōD",
+        "url": "https://app.clod.io/",
+        "domain": "app.clod.io",
+        "desc": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]",
+        "source": "mnfst-free-llm-apis",
+        "meta": {}
+      }
+    ],
     "candidates": [
       {
         "name": "ModelScope",
@@ -2004,7 +2026,8 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models"
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2021,7 +2044,8 @@ window.BEZLIMIT_DATA = {
         "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
         "source": "freellm-apis",
         "sources": [
-          "freellm-apis"
+          "freellm-apis",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2207,14 +2231,29 @@ window.BEZLIMIT_DATA = {
     ],
     "providerChanges": [
       {
-        "name": "ModelScope",
+        "name": "OpenRouter",
         "field": "freeModels",
-        "from": 33,
-        "to": 35
+        "from": 25,
+        "to": 26
       }
     ],
     "statusChanges": [],
     "history": [
+      {
+        "at": "2026-12-19T11:25:04+00:00",
+        "type": "new_models",
+        "text": "OpenRouter :free: новая бесплатная модель — Prime Intellect: INTELLECT-4"
+      },
+      {
+        "at": "2026-12-19T11:25:04+00:00",
+        "type": "provider_change",
+        "text": "OpenRouter: бесплатных моделей 25 → 26"
+      },
+      {
+        "at": "2026-12-19T11:25:04+00:00",
+        "type": "new_service",
+        "text": "Новый сервис во внешнем каталоге: CLōD — Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]"
+      },
       {
         "at": "2026-12-18T11:54:48+00:00",
         "type": "provider_change",

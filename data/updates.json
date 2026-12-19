@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T11:54:48+00:00",
-  "run": 5,
+  "generatedAt": "2026-12-19T11:25:04+00:00",
+  "run": 6,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 95,
-    "candidatesNew": 0,
+    "candidatesTotal": 96,
+    "candidatesNew": 1,
     "knownHits": 22,
-    "seenTotal": 95,
-    "orFree": 13,
+    "seenTotal": 96,
+    "orFree": 14,
     "zenFree": 10
   },
   "sources": [
@@ -36,8 +36,8 @@
       "title": "awesome-free-llm-apis (mnfst)",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "ok": true,
-      "entries": 18,
-      "newCount": 0,
+      "entries": 19,
+      "newCount": 1,
       "error": null
     },
     {
@@ -50,9 +50,25 @@
       "error": null
     }
   ],
-  "newModels": [],
+  "newModels": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4",
+      "source": "OpenRouter :free",
+      "context": 1048576
+    }
+  ],
   "removedModels": [],
-  "newCandidates": [],
+  "newCandidates": [
+    {
+      "name": "CLōD",
+      "url": "https://app.clod.io/",
+      "domain": "app.clod.io",
+      "desc": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]",
+      "source": "mnfst-free-llm-apis",
+      "meta": {}
+    }
+  ],
   "candidates": [
     {
       "name": "ModelScope",
@@ -99,7 +115,8 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models"
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -116,7 +133,8 @@
       "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
       "source": "freellm-apis",
       "sources": [
-        "freellm-apis"
+        "freellm-apis",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -302,14 +320,29 @@
   ],
   "providerChanges": [
     {
-      "name": "ModelScope",
+      "name": "OpenRouter",
       "field": "freeModels",
-      "from": 33,
-      "to": 35
+      "from": 25,
+      "to": 26
     }
   ],
   "statusChanges": [],
   "history": [
+    {
+      "at": "2026-12-19T11:25:04+00:00",
+      "type": "new_models",
+      "text": "OpenRouter :free: новая бесплатная модель — Prime Intellect: INTELLECT-4"
+    },
+    {
+      "at": "2026-12-19T11:25:04+00:00",
+      "type": "provider_change",
+      "text": "OpenRouter: бесплатных моделей 25 → 26"
+    },
+    {
+      "at": "2026-12-19T11:25:04+00:00",
+      "type": "new_service",
+      "text": "Новый сервис во внешнем каталоге: CLōD — Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]"
+    },
     {
       "at": "2026-12-18T11:54:48+00:00",
       "type": "provider_change",
