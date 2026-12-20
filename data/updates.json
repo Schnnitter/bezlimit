@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T11:25:04+00:00",
-  "run": 6,
+  "generatedAt": "2026-12-20T11:32:05+00:00",
+  "run": 7,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
     "candidatesTotal": 96,
-    "candidatesNew": 1,
+    "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
     "orFree": 14,
@@ -37,7 +37,7 @@
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "ok": true,
       "entries": 19,
-      "newCount": 1,
+      "newCount": 0,
       "error": null
     },
     {
@@ -50,25 +50,9 @@
       "error": null
     }
   ],
-  "newModels": [
-    {
-      "id": "prime-intellect/intellect-4:free",
-      "name": "Prime Intellect: INTELLECT-4",
-      "source": "OpenRouter :free",
-      "context": 1048576
-    }
-  ],
+  "newModels": [],
   "removedModels": [],
-  "newCandidates": [
-    {
-      "name": "CLōD",
-      "url": "https://app.clod.io/",
-      "domain": "app.clod.io",
-      "desc": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]",
-      "source": "mnfst-free-llm-apis",
-      "meta": {}
-    }
-  ],
+  "newCandidates": [],
   "candidates": [
     {
       "name": "ModelScope",
@@ -318,14 +302,7 @@
       "meta": {}
     }
   ],
-  "providerChanges": [
-    {
-      "name": "OpenRouter",
-      "field": "freeModels",
-      "from": 25,
-      "to": 26
-    }
-  ],
+  "providerChanges": [],
   "statusChanges": [],
   "history": [
     {

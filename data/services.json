@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:24:55+00:00",
+  "generatedAt": "2026-12-20T11:31:56+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1771,7 +1771,7 @@
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-19T11:24:52+00:00",
+      "fetchedAt": "2026-12-20T11:31:53+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1850,52 +1850,52 @@
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-19T11:24:52+00:00",
+      "fetchedAt": "2026-12-20T11:31:53+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
-    "cerebras": 200,
-    "kiro": 200,
-    "antigravity": 200,
-    "antigravity-cli": 200,
     "openrouter": 200,
-    "groq": 200,
     "google-ai-studio": 200,
-    "cursor": 200,
+    "antigravity": 200,
+    "cerebras": 200,
+    "antigravity-cli": 200,
+    "kiro": 200,
+    "groq": 200,
     "github-copilot": 200,
-    "trae": 200,
-    "qwen-code": 200,
-    "windsurf": 200,
-    "copilot-ms": 200,
-    "duckduckgo-ai": 200,
-    "claude-free": 403,
-    "gemini-app": 200,
     "cline": 200,
-    "chatgpt": 200,
+    "cursor": 200,
+    "qwen-code": 200,
     "deepseek": 202,
+    "windsurf": 200,
+    "workbuddy": 200,
+    "claude-free": 403,
+    "copilot-ms": 200,
+    "gemini-app": 200,
+    "chatgpt": 200,
+    "duckduckgo-ai": 200,
+    "colab": 200,
     "kilo-code": 200,
-    "qwen-chat": 200,
     "kaggle": 200,
+    "trae": 200,
     "ollama": 200,
+    "lm-studio": 200,
     "nvidia-nim": 200,
     "cloudflare": 200,
-    "workbuddy": 200,
     "codespaces": 200,
-    "huggingface": 200,
-    "colab": 200,
-    "lm-studio": 200,
-    "pollinations": 200,
-    "mistral": 200,
+    "qwen-chat": 200,
     "le-chat": 403,
-    "llm7": 200,
-    "cohere": 200,
-    "sambanova": 200,
-    "zai": 200,
     "gigachat": 200,
-    "ovh": 200,
-    "kimi": 200
+    "huggingface": 200,
+    "pollinations": 200,
+    "llm7": 200,
+    "sambanova": 200,
+    "cohere": 200,
+    "zai": 200,
+    "mistral": 200,
+    "kimi": 200,
+    "ovh": 200
   },
   "stats": {
     "services": 41,
@@ -1909,14 +1909,14 @@
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-19T11:25:04+00:00",
-    "run": 6,
+    "generatedAt": "2026-12-20T11:32:05+00:00",
+    "run": 7,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
       "candidatesTotal": 96,
-      "candidatesNew": 1,
+      "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
       "orFree": 14,
@@ -1947,7 +1947,7 @@
         "url": "https://github.com/mnfst/awesome-free-llm-apis",
         "ok": true,
         "entries": 19,
-        "newCount": 1,
+        "newCount": 0,
         "error": null
       },
       {
@@ -1960,25 +1960,9 @@
         "error": null
       }
     ],
-    "newModels": [
-      {
-        "id": "prime-intellect/intellect-4:free",
-        "name": "Prime Intellect: INTELLECT-4",
-        "source": "OpenRouter :free",
-        "context": 1048576
-      }
-    ],
+    "newModels": [],
     "removedModels": [],
-    "newCandidates": [
-      {
-        "name": "CLōD",
-        "url": "https://app.clod.io/",
-        "domain": "app.clod.io",
-        "desc": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]",
-        "source": "mnfst-free-llm-apis",
-        "meta": {}
-      }
-    ],
+    "newCandidates": [],
     "candidates": [
       {
         "name": "ModelScope",
@@ -2228,14 +2212,7 @@
         "meta": {}
       }
     ],
-    "providerChanges": [
-      {
-        "name": "OpenRouter",
-        "field": "freeModels",
-        "from": 25,
-        "to": 26
-      }
-    ],
+    "providerChanges": [],
     "statusChanges": [],
     "history": [
       {

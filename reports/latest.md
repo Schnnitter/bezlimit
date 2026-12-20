@@ -1,15 +1,12 @@
-# БЕЗЛИМИТ-бот — отчёт от 19 декабря 2026, 11:25
+# БЕЗЛИМИТ-бот — отчёт от 20 декабря 2026, 11:32
 
-Прогон №6 · источников: 4/4 · кандидатов во внешних каталогах: 96 (новых: 1) · OpenRouter :free: 14 · OpenCode Zen: 10
+Прогон №7 · источников: 4/4 · кандидатов во внешних каталогах: 96 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 10
 
 ## Новые бесплатные модели
-- **Prime Intellect: INTELLECT-4** — OpenRouter :free (контекст 1M)
+- новых моделей с прошлого запуска нет
 
 ## Новые сервисы во внешних каталогах (в нашем каталоге их ещё нет)
-- **[CLōD](https://app.clod.io/)** — Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20] _(источник: mnfst-free-llm-apis)_
-
-## Изменились лимиты у провайдеров
-- OpenRouter: бесплатных моделей 25 → 26
+- новых кандидатов нет
 
 ## Кандидаты, которых нет в нашем каталоге (топ)
 - [ModelScope](https://modelscope.cn) — 35 бесплатных моделей · карта: registration · контекст 1M · Multimodal _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
@@ -35,7 +32,7 @@
 |---|---|---|---|
 | [awesome-freellm-apis (freellm.net)](https://github.com/open-free-llm-api/awesome-freellm-apis) | 21 | 0 | ок |
 | [awesome-free-models (12britz)](https://github.com/12britz/awesome-free-models) | 118 | 0 | ок |
-| [awesome-free-llm-apis (mnfst)](https://github.com/mnfst/awesome-free-llm-apis) | 19 | 1 | ок |
+| [awesome-free-llm-apis (mnfst)](https://github.com/mnfst/awesome-free-llm-apis) | 19 | 0 | ок |
 | [free-for-dev (ripienaar)](https://github.com/ripienaar/free-for-dev) | 24 | 0 | ок |
 
 ---
