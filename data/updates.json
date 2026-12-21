@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T11:32:05+00:00",
-  "run": 7,
+  "generatedAt": "2026-12-21T14:03:28+00:00",
+  "run": 8,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 96,
+    "candidatesTotal": 94,
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
@@ -117,8 +117,7 @@
       "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
       "source": "freellm-apis",
       "sources": [
-        "freellm-apis",
-        "mnfst-free-llm-apis"
+        "freellm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -136,8 +135,7 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models",
-        "mnfst-free-llm-apis"
+        "awesome-free-models"
       ],
       "isNew": false,
       "meta": {

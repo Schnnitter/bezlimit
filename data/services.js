@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-20T11:31:56+00:00",
+  "generatedAt": "2026-12-21T14:03:18+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1772,7 +1772,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-20T11:31:53+00:00",
+      "fetchedAt": "2026-12-21T14:03:16+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1851,50 +1851,50 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-20T11:31:53+00:00",
+      "fetchedAt": "2026-12-21T14:03:16+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
     "openrouter": 200,
-    "google-ai-studio": 200,
-    "antigravity": 200,
     "cerebras": 200,
-    "antigravity-cli": 200,
+    "google-ai-studio": 200,
     "kiro": 200,
+    "antigravity": 200,
+    "antigravity-cli": 200,
     "groq": 200,
     "github-copilot": 200,
-    "cline": 200,
-    "cursor": 200,
-    "qwen-code": 200,
-    "deepseek": 202,
     "windsurf": 200,
-    "workbuddy": 200,
+    "deepseek": 202,
+    "cline": 200,
+    "qwen-code": 200,
+    "duckduckgo-ai": 200,
+    "cursor": 200,
     "claude-free": 403,
     "copilot-ms": 200,
-    "gemini-app": 200,
-    "chatgpt": 200,
-    "duckduckgo-ai": 200,
-    "colab": 200,
-    "kilo-code": 200,
-    "kaggle": 200,
-    "trae": 200,
-    "ollama": 200,
-    "lm-studio": 200,
-    "nvidia-nim": 200,
-    "cloudflare": 200,
-    "codespaces": 200,
     "qwen-chat": 200,
-    "le-chat": 403,
-    "gigachat": 200,
+    "kilo-code": 200,
+    "workbuddy": 200,
+    "chatgpt": 200,
+    "trae": 200,
+    "gemini-app": 200,
+    "kaggle": 200,
+    "colab": 200,
+    "ollama": 200,
+    "nvidia-nim": 200,
+    "lm-studio": 200,
+    "codespaces": 200,
     "huggingface": 200,
+    "le-chat": 403,
     "pollinations": 200,
-    "llm7": 200,
-    "sambanova": 200,
-    "cohere": 200,
+    "cloudflare": 200,
     "zai": 200,
+    "llm7": 200,
+    "cohere": 200,
     "mistral": 200,
+    "sambanova": 200,
+    "gigachat": 200,
     "kimi": 200,
     "ovh": 200
   },
@@ -1910,13 +1910,13 @@ window.BEZLIMIT_DATA = {
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-20T11:32:05+00:00",
-    "run": 7,
+    "generatedAt": "2026-12-21T14:03:28+00:00",
+    "run": 8,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
-      "candidatesTotal": 96,
+      "candidatesTotal": 94,
       "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
@@ -2028,8 +2028,7 @@ window.BEZLIMIT_DATA = {
         "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
         "source": "freellm-apis",
         "sources": [
-          "freellm-apis",
-          "mnfst-free-llm-apis"
+          "freellm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2047,8 +2046,7 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models",
-          "mnfst-free-llm-apis"
+          "awesome-free-models"
         ],
         "isNew": false,
         "meta": {
