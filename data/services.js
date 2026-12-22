@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-21T14:03:18+00:00",
+  "generatedAt": "2026-12-22T13:23:21+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1684,8 +1684,14 @@ window.BEZLIMIT_DATA = {
   "live": {
     "openrouter": {
       "ok": true,
-      "count": 14,
+      "count": 15,
       "models": [
+        {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1",
+          "provider": "particle-ai",
+          "context": 1048576
+        },
         {
           "id": "prime-intellect/intellect-4:free",
           "name": "Prime Intellect: INTELLECT-4",
@@ -1772,7 +1778,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-21T14:03:16+00:00",
+      "fetchedAt": "2026-12-22T13:23:19+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1851,52 +1857,52 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-21T14:03:16+00:00",
+      "fetchedAt": "2026-12-22T13:23:19+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
     "openrouter": 200,
-    "cerebras": 200,
-    "google-ai-studio": 200,
     "kiro": 200,
-    "antigravity": 200,
-    "antigravity-cli": 200,
     "groq": 200,
+    "cerebras": 200,
+    "antigravity": 200,
+    "cursor": 200,
+    "cline": 200,
+    "antigravity-cli": 200,
+    "deepseek": 202,
     "github-copilot": 200,
     "windsurf": 200,
-    "deepseek": 202,
-    "cline": 200,
-    "qwen-code": 200,
-    "duckduckgo-ai": 200,
-    "cursor": 200,
-    "claude-free": 403,
+    "google-ai-studio": 200,
     "copilot-ms": 200,
+    "qwen-code": 200,
+    "claude-free": 403,
     "qwen-chat": 200,
-    "kilo-code": 200,
-    "workbuddy": 200,
-    "chatgpt": 200,
-    "trae": 200,
     "gemini-app": 200,
-    "kaggle": 200,
+    "chatgpt": 200,
+    "duckduckgo-ai": 200,
+    "kilo-code": 200,
     "colab": 200,
+    "kaggle": 200,
     "ollama": 200,
+    "workbuddy": 200,
+    "cloudflare": 200,
     "nvidia-nim": 200,
-    "lm-studio": 200,
     "codespaces": 200,
+    "trae": 200,
     "huggingface": 200,
+    "sambanova": 200,
+    "lm-studio": 200,
     "le-chat": 403,
     "pollinations": 200,
-    "cloudflare": 200,
-    "zai": 200,
     "llm7": 200,
     "cohere": 200,
+    "zai": 200,
     "mistral": 200,
-    "sambanova": 200,
     "gigachat": 200,
-    "kimi": 200,
-    "ovh": 200
+    "ovh": 200,
+    "kimi": 200
   },
   "stats": {
     "services": 41,
@@ -1904,23 +1910,23 @@ window.BEZLIMIT_DATA = {
     "noCard": 41,
     "noSignup": 8,
     "featured": 9,
-    "openrouterFree": 14,
+    "openrouterFree": 15,
     "zenFree": 10,
     "checkedOnline": 39,
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-21T14:03:28+00:00",
-    "run": 8,
+    "generatedAt": "2026-12-22T13:23:31+00:00",
+    "run": 9,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
-      "candidatesTotal": 94,
+      "candidatesTotal": 95,
       "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
-      "orFree": 14,
+      "orFree": 15,
       "zenFree": 10
     },
     "sources": [
@@ -1961,7 +1967,14 @@ window.BEZLIMIT_DATA = {
         "error": null
       }
     ],
-    "newModels": [],
+    "newModels": [
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1",
+        "source": "OpenRouter :free",
+        "context": 1048576
+      }
+    ],
     "removedModels": [],
     "newCandidates": [],
     "candidates": [
@@ -2028,7 +2041,8 @@ window.BEZLIMIT_DATA = {
         "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
         "source": "freellm-apis",
         "sources": [
-          "freellm-apis"
+          "freellm-apis",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2211,9 +2225,26 @@ window.BEZLIMIT_DATA = {
         "meta": {}
       }
     ],
-    "providerChanges": [],
+    "providerChanges": [
+      {
+        "name": "NVIDIA NIM",
+        "field": "freeModels",
+        "from": 85,
+        "to": 83
+      }
+    ],
     "statusChanges": [],
     "history": [
+      {
+        "at": "2026-12-22T13:23:31+00:00",
+        "type": "new_models",
+        "text": "OpenRouter :free: новая бесплатная модель — Particle AI: Particle-1"
+      },
+      {
+        "at": "2026-12-22T13:23:31+00:00",
+        "type": "provider_change",
+        "text": "NVIDIA NIM: бесплатных моделей 85 → 83"
+      },
       {
         "at": "2026-12-19T11:25:04+00:00",
         "type": "new_models",

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runs": 8,
-  "lastRun": "2026-12-21T14:03:28+00:00",
+  "runs": 9,
+  "lastRun": "2026-12-22T13:23:31+00:00",
   "lastSourceDiscovery": "2026-12-16T23:29:43+02:00",
   "live": {
     "openrouter": [
@@ -12,6 +12,7 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3.5-super-vl:free",
+      "particle-ai/particle-1:free",
       "prime-intellect/intellect-4:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall-fast:free",
@@ -44,7 +45,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 35,
         "card": "Registration",
@@ -61,7 +62,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 6,
         "card": "No",
@@ -79,7 +80,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 4,
         "card": "No",
@@ -96,7 +97,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 4,
         "card": "No",
@@ -114,7 +115,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 4,
         "card": "No",
@@ -131,7 +132,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 2,
         "card": "No",
@@ -148,7 +149,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 2,
         "card": "No",
@@ -164,7 +165,7 @@
         "freellm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 2,
         "card": "Registration",
@@ -180,7 +181,7 @@
         "freellm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {
         "freeModels": 2,
         "card": "No",
@@ -196,7 +197,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "ai21.com": {
@@ -207,7 +208,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "aider.chat": {
@@ -218,7 +219,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "ainative.studio": {
@@ -229,7 +230,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "cn.aliyun.com": {
@@ -240,7 +241,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "aws.amazon.com": {
@@ -251,7 +252,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "anakin.ai": {
@@ -262,7 +263,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "anyapi.ai": {
@@ -273,7 +274,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "anythingllm.com": {
@@ -284,7 +285,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "arize.com": {
@@ -295,7 +296,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "id.atom9.com": {
@@ -317,7 +318,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "big-agi.com": {
@@ -328,7 +329,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "api.bfl.ai": {
@@ -339,7 +340,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "bolt.new": {
@@ -350,7 +351,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "braintrustdata.com": {
@@ -361,7 +362,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "api.oriper.com": {
@@ -372,7 +373,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "askclair.ai": {
@@ -383,7 +384,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "claix.dev": {
@@ -394,7 +395,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "cloudcode.one": {
@@ -405,7 +406,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "codebuff.com": {
@@ -416,7 +417,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "sourcegraph.com": {
@@ -427,7 +428,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "comet.com": {
@@ -438,7 +439,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "continue.dev": {
@@ -449,7 +450,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "coze.com": {
@@ -460,7 +461,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "deepinfra.com": {
@@ -471,7 +472,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "evalship.com": {
@@ -482,7 +483,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "fal.ai": {
@@ -493,7 +494,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "fireworks.ai": {
@@ -504,7 +505,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "free.ai": {
@@ -515,7 +516,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "freeaiapikey.com": {
@@ -526,7 +527,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "futureagi.com": {
@@ -537,7 +538,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "gonkabroker.com": {
@@ -548,7 +549,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "goose-docs.ai": {
@@ -559,7 +560,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "nomic.ai": {
@@ -570,7 +571,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "hyperbolic.ai": {
@@ -581,7 +582,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "inpherio.co.uk": {
@@ -592,7 +593,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "jan.ai": {
@@ -603,7 +604,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "platform.kimi.com": {
@@ -614,7 +615,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "langfuse.com": {
@@ -625,7 +626,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "langwatch.ai": {
@@ -636,7 +637,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "latitude.so": {
@@ -647,7 +648,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "librechat.ai": {
@@ -658,7 +659,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "litellm.ai": {
@@ -669,7 +670,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "llamacoder.together.ai": {
@@ -680,7 +681,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "llamaedge.com": {
@@ -691,7 +692,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "lobehub.com": {
@@ -702,7 +703,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "localai.io": {
@@ -713,7 +714,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "longcat.chat": {
@@ -724,7 +725,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "lumenfall.ai": {
@@ -735,7 +736,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "getmaxim.ai": {
@@ -746,7 +747,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "mediaworkbench.ai": {
@@ -757,7 +758,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "azure.microsoft.com": {
@@ -768,7 +769,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "marketplace.visualstudio.com": {
@@ -779,7 +780,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "nebius.com": {
@@ -790,7 +791,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "novita.ai": {
@@ -801,7 +802,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "console.nscale.com": {
@@ -812,7 +813,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "getoffgridai.co": {
@@ -823,7 +824,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "omniroute.online": {
@@ -834,7 +835,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "onomeo.com": {
@@ -845,7 +846,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "openwebui.com": {
@@ -856,7 +857,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "openhands.dev": {
@@ -867,7 +868,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "orcarouter.ai": {
@@ -878,7 +879,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "orz.md": {
@@ -889,7 +890,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "pi.dev": {
@@ -900,7 +901,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "poe.com": {
@@ -911,7 +912,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "portkey.ai": {
@@ -923,7 +924,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "quock.app": {
@@ -934,7 +935,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "replicate.com": {
@@ -945,7 +946,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "reportgpt.app": {
@@ -956,7 +957,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "requesty.ai": {
@@ -967,7 +968,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "respan.ai": {
@@ -978,7 +979,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "runcrate.ai": {
@@ -989,7 +990,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "runpod.io": {
@@ -1000,7 +1001,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "siliconflow.cn": {
@@ -1011,7 +1012,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "account.siliconflow.cn": {
@@ -1022,7 +1023,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "tabbyml.com": {
@@ -1033,7 +1034,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "telemetry.dev": {
@@ -1044,7 +1045,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "together.ai": {
@@ -1055,7 +1056,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "transcript.lol": {
@@ -1066,7 +1067,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "typesafe.ai": {
@@ -1077,18 +1078,18 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "vaaya.ai": {
       "name": "Vaaya",
       "url": "https://vaaya.ai/signup?return_to=%2Ffree-llm-api%2Fkey",
-      "desc": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old. [^19]",
+      "desc": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old. [^19]",
       "sources": [
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "vercel.com": {
@@ -1099,7 +1100,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "weflayr.com": {
@@ -1110,7 +1111,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "zenable.io": {
@@ -1121,7 +1122,7 @@
         "free-for-dev"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "zerolimitai.com": {
@@ -1132,7 +1133,7 @@
         "awesome-free-models"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "meta": {}
     },
     "app.clod.io": {
@@ -1143,7 +1144,7 @@
         "mnfst-free-llm-apis"
       ],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-22",
       "meta": {}
     }
   },
@@ -1153,184 +1154,184 @@
       "freeModels": 6,
       "card": "No",
       "context": "256K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "aion labs": {
       "name": "Aion Labs",
       "freeModels": 4,
       "card": "No",
       "context": "128K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "chutes ai": {
       "name": "Chutes.ai",
       "freeModels": 2,
       "card": "No",
       "context": "131K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "cloudflare workers ai": {
       "name": "Cloudflare Workers AI",
       "freeModels": 25,
       "card": "No",
       "context": "256K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "cohere": {
       "name": "Cohere",
       "freeModels": 10,
       "card": "No",
       "context": "256K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "glhf chat": {
       "name": "Glhf.chat",
       "freeModels": 2,
       "card": "No",
       "context": "131K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "gonka broker": {
       "name": "Gonka Broker",
       "freeModels": 4,
       "card": "No",
       "context": "400K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "grok xai": {
       "name": "Grok (xAI)",
       "freeModels": 2,
       "card": "Registration",
       "context": "131K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "groq": {
       "name": "Groq",
       "freeModels": 9,
       "card": "No",
       "context": "131K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "kilo code": {
       "name": "Kilo Code",
       "freeModels": 18,
       "card": "No",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "llm7 io": {
       "name": "LLM7.io",
       "freeModels": 11,
       "card": "No",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "mistral ai": {
       "name": "Mistral AI",
       "freeModels": 10,
       "card": "No",
       "context": "256K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "modelscope": {
       "name": "ModelScope",
       "freeModels": 35,
       "card": "Registration",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "nvidia nim": {
       "name": "NVIDIA NIM",
-      "freeModels": 85,
+      "freeModels": 83,
       "card": "Phone verification",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "ollama cloud": {
       "name": "Ollama Cloud",
       "freeModels": 2,
       "card": "No",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "opencode zen": {
       "name": "OpenCode Zen",
       "freeModels": 20,
       "card": "Registration",
       "context": "4M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "openrouter": {
       "name": "OpenRouter",
       "freeModels": 26,
       "card": "",
       "context": "1M",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "ovhcloud ai endpoints": {
       "name": "OVHcloud AI Endpoints",
       "freeModels": 8,
       "card": "No",
       "context": "262K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "siliconflow": {
       "name": "SiliconFlow",
       "freeModels": 2,
       "card": "No",
       "context": "0",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "z ai zhipu ai": {
       "name": "Z AI (Zhipu AI)",
       "freeModels": 4,
       "card": "No",
       "context": "200K",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     }
   },
   "statuses": {
     "opencode": 200,
     "openrouter": 200,
-    "cerebras": 200,
-    "google-ai-studio": 200,
     "kiro": 200,
-    "antigravity": 200,
-    "antigravity-cli": 200,
     "groq": 200,
+    "cerebras": 200,
+    "antigravity": 200,
+    "cursor": 200,
+    "cline": 200,
+    "antigravity-cli": 200,
+    "deepseek": 202,
     "github-copilot": 200,
     "windsurf": 200,
-    "deepseek": 202,
-    "cline": 200,
-    "qwen-code": 200,
-    "duckduckgo-ai": 200,
-    "cursor": 200,
-    "claude-free": 403,
+    "google-ai-studio": 200,
     "copilot-ms": 200,
+    "qwen-code": 200,
+    "claude-free": 403,
     "qwen-chat": 200,
-    "kilo-code": 200,
-    "workbuddy": 200,
-    "chatgpt": 200,
-    "trae": 200,
     "gemini-app": 200,
-    "kaggle": 200,
+    "chatgpt": 200,
+    "duckduckgo-ai": 200,
+    "kilo-code": 200,
     "colab": 200,
+    "kaggle": 200,
     "ollama": 200,
+    "workbuddy": 200,
+    "cloudflare": 200,
     "nvidia-nim": 200,
-    "lm-studio": 200,
     "codespaces": 200,
+    "trae": 200,
     "huggingface": 200,
+    "sambanova": 200,
+    "lm-studio": 200,
     "le-chat": 403,
     "pollinations": 200,
-    "cloudflare": 200,
-    "zai": 200,
     "llm7": 200,
     "cohere": 200,
+    "zai": 200,
     "mistral": 200,
-    "sambanova": 200,
     "gigachat": 200,
-    "kimi": 200,
-    "ovh": 200
+    "ovh": 200,
+    "kimi": 200
   },
   "autoSources": [],
   "history": [
@@ -1358,7 +1359,17 @@
       "at": "2026-12-19T11:25:04+00:00",
       "type": "new_models",
       "text": "OpenRouter :free: новая бесплатная модель — Prime Intellect: INTELLECT-4"
+    },
+    {
+      "at": "2026-12-22T13:23:31+00:00",
+      "type": "provider_change",
+      "text": "NVIDIA NIM: бесплатных моделей 85 → 83"
+    },
+    {
+      "at": "2026-12-22T13:23:31+00:00",
+      "type": "new_models",
+      "text": "OpenRouter :free: новая бесплатная модель — Particle AI: Particle-1"
     }
   ],
-  "lastIssueFingerprint": "e0448c8506f256714dbf9f71cd21080f22084e8d"
+  "lastIssueFingerprint": "e96bc17ad0012dc77e630a02712c5edd1d936ba1"
 }

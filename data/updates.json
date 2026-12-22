@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T14:03:28+00:00",
-  "run": 8,
+  "generatedAt": "2026-12-22T13:23:31+00:00",
+  "run": 9,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 94,
+    "candidatesTotal": 95,
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
-    "orFree": 14,
+    "orFree": 15,
     "zenFree": 10
   },
   "sources": [
@@ -50,7 +50,14 @@
       "error": null
     }
   ],
-  "newModels": [],
+  "newModels": [
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1",
+      "source": "OpenRouter :free",
+      "context": 1048576
+    }
+  ],
   "removedModels": [],
   "newCandidates": [],
   "candidates": [
@@ -117,7 +124,8 @@
       "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
       "source": "freellm-apis",
       "sources": [
-        "freellm-apis"
+        "freellm-apis",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -300,9 +308,26 @@
       "meta": {}
     }
   ],
-  "providerChanges": [],
+  "providerChanges": [
+    {
+      "name": "NVIDIA NIM",
+      "field": "freeModels",
+      "from": 85,
+      "to": 83
+    }
+  ],
   "statusChanges": [],
   "history": [
+    {
+      "at": "2026-12-22T13:23:31+00:00",
+      "type": "new_models",
+      "text": "OpenRouter :free: новая бесплатная модель — Particle AI: Particle-1"
+    },
+    {
+      "at": "2026-12-22T13:23:31+00:00",
+      "type": "provider_change",
+      "text": "NVIDIA NIM: бесплатных моделей 85 → 83"
+    },
     {
       "at": "2026-12-19T11:25:04+00:00",
       "type": "new_models",

@@ -1,18 +1,21 @@
-# БЕЗЛИМИТ-бот — отчёт от 21 декабря 2026, 14:03
+# БЕЗЛИМИТ-бот — отчёт от 22 декабря 2026, 13:23
 
-Прогон №8 · источников: 4/4 · кандидатов во внешних каталогах: 94 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 10
+Прогон №9 · источников: 4/4 · кандидатов во внешних каталогах: 95 (новых: 0) · OpenRouter :free: 15 · OpenCode Zen: 10
 
 ## Новые бесплатные модели
-- новых моделей с прошлого запуска нет
+- **Particle AI: Particle-1** — OpenRouter :free (контекст 1M)
 
 ## Новые сервисы во внешних каталогах (в нашем каталоге их ещё нет)
 - новых кандидатов нет
+
+## Изменились лимиты у провайдеров
+- NVIDIA NIM: бесплатных моделей 85 → 83
 
 ## Кандидаты, которых нет в нашем каталоге (топ)
 - [ModelScope](https://modelscope.cn) — 35 бесплатных моделей · карта: registration · контекст 1M · Multimodal _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
 - [Agnes AI](https://platform.agnes-ai.com) — 6 бесплатных моделей · карта: no · контекст 256K · Multimodal _( freellm-apis, awesome-free-models )_
 - [Aion Labs](https://www.aionlabs.ai) — 4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning _( freellm-apis, awesome-free-models, mnfst-free-llm-apis )_
-- [Gonka Broker](https://app.gonkabroker.com) — 4 бесплатных моделей · карта: no · контекст 400K · Multimodal _( freellm-apis )_
+- [Gonka Broker](https://app.gonkabroker.com) — 4 бесплатных моделей · карта: no · контекст 400K · Multimodal _( freellm-apis, mnfst-free-llm-apis )_
 - [Z AI (Zhipu AI)](https://open.bigmodel.cn) — 4 бесплатных моделей · карта: no · контекст 200K · Multimodal _( freellm-apis, awesome-free-models )_
 - [Chutes.ai](https://chutes.ai) — 2 бесплатных моделей · карта: no · контекст 131K · Text, Reasoning _( freellm-apis, awesome-free-models )_
 - [Glhf.chat](https://glhf.chat) — 2 бесплатных моделей · карта: no · контекст 131K · Text _( freellm-apis, awesome-free-models )_
