@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-22T13:23:21+00:00",
+  "generatedAt": "2026-12-23T13:00:01+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1684,7 +1684,7 @@ window.BEZLIMIT_DATA = {
   "live": {
     "openrouter": {
       "ok": true,
-      "count": 15,
+      "count": 14,
       "models": [
         {
           "id": "particle-ai/particle-1:free",
@@ -1769,16 +1769,10 @@ window.BEZLIMIT_DATA = {
           "name": "NVIDIA: Nemotron 3 Nano Omni",
           "provider": "nvidia",
           "context": 256000
-        },
-        {
-          "id": "scaledown/toolcall-fast:free",
-          "name": "ScaleDown: Toolcall Fast",
-          "provider": "scaledown",
-          "context": 100000
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-22T13:23:19+00:00",
+      "fetchedAt": "2026-12-23T12:59:57+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1857,50 +1851,50 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-22T13:23:19+00:00",
+      "fetchedAt": "2026-12-23T12:59:57+00:00",
       "error": null
     }
   },
   "status": {
     "opencode": 200,
     "openrouter": 200,
+    "antigravity": 200,
     "kiro": 200,
     "groq": 200,
+    "antigravity-cli": 200,
     "cerebras": 200,
-    "antigravity": 200,
     "cursor": 200,
     "cline": 200,
-    "antigravity-cli": 200,
-    "deepseek": 202,
     "github-copilot": 200,
+    "deepseek": 202,
     "windsurf": 200,
+    "qwen-code": 200,
     "google-ai-studio": 200,
     "copilot-ms": 200,
-    "qwen-code": 200,
-    "claude-free": 403,
+    "workbuddy": 200,
     "qwen-chat": 200,
+    "claude-free": 403,
     "gemini-app": 200,
     "chatgpt": 200,
-    "duckduckgo-ai": 200,
-    "kilo-code": 200,
     "colab": 200,
+    "duckduckgo-ai": 200,
+    "trae": 200,
     "kaggle": 200,
+    "kilo-code": 200,
     "ollama": 200,
-    "workbuddy": 200,
     "cloudflare": 200,
     "nvidia-nim": 200,
-    "codespaces": 200,
-    "trae": 200,
-    "huggingface": 200,
-    "sambanova": 200,
     "lm-studio": 200,
+    "sambanova": 200,
+    "huggingface": 200,
     "le-chat": 403,
-    "pollinations": 200,
+    "codespaces": 200,
     "llm7": 200,
-    "cohere": 200,
-    "zai": 200,
-    "mistral": 200,
+    "pollinations": 200,
     "gigachat": 200,
+    "zai": 200,
+    "cohere": 200,
+    "mistral": 200,
     "ovh": 200,
     "kimi": 200
   },
@@ -1910,14 +1904,14 @@ window.BEZLIMIT_DATA = {
     "noCard": 41,
     "noSignup": 8,
     "featured": 9,
-    "openrouterFree": 15,
+    "openrouterFree": 14,
     "zenFree": 10,
     "checkedOnline": 39,
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-22T13:23:31+00:00",
-    "run": 9,
+    "generatedAt": "2026-12-23T13:00:11+00:00",
+    "run": 10,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
@@ -1926,7 +1920,7 @@ window.BEZLIMIT_DATA = {
       "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
-      "orFree": 15,
+      "orFree": 14,
       "zenFree": 10
     },
     "sources": [
@@ -1967,15 +1961,13 @@ window.BEZLIMIT_DATA = {
         "error": null
       }
     ],
-    "newModels": [
+    "newModels": [],
+    "removedModels": [
       {
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1",
-        "source": "OpenRouter :free",
-        "context": 1048576
+        "id": "scaledown/toolcall-fast:free",
+        "source": "OpenRouter :free"
       }
     ],
-    "removedModels": [],
     "newCandidates": [],
     "candidates": [
       {
@@ -2023,8 +2015,7 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models",
-          "mnfst-free-llm-apis"
+          "awesome-free-models"
         ],
         "isNew": false,
         "meta": {
@@ -2041,8 +2032,7 @@ window.BEZLIMIT_DATA = {
         "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
         "source": "freellm-apis",
         "sources": [
-          "freellm-apis",
-          "mnfst-free-llm-apis"
+          "freellm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2060,7 +2050,8 @@ window.BEZLIMIT_DATA = {
         "source": "freellm-apis",
         "sources": [
           "freellm-apis",
-          "awesome-free-models"
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {
@@ -2227,14 +2218,24 @@ window.BEZLIMIT_DATA = {
     ],
     "providerChanges": [
       {
-        "name": "NVIDIA NIM",
+        "name": "OpenRouter",
         "field": "freeModels",
-        "from": 85,
-        "to": 83
+        "from": 26,
+        "to": 27
       }
     ],
     "statusChanges": [],
     "history": [
+      {
+        "at": "2026-12-23T13:00:11+00:00",
+        "type": "removed_models",
+        "text": "OpenRouter :free: пропала из бесплатных — scaledown/toolcall-fast:free"
+      },
+      {
+        "at": "2026-12-23T13:00:11+00:00",
+        "type": "provider_change",
+        "text": "OpenRouter: бесплатных моделей 26 → 27"
+      },
       {
         "at": "2026-12-22T13:23:31+00:00",
         "type": "new_models",

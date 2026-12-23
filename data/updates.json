@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:23:31+00:00",
-  "run": 9,
+  "generatedAt": "2026-12-23T13:00:11+00:00",
+  "run": 10,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
@@ -9,7 +9,7 @@
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
-    "orFree": 15,
+    "orFree": 14,
     "zenFree": 10
   },
   "sources": [
@@ -50,15 +50,13 @@
       "error": null
     }
   ],
-  "newModels": [
+  "newModels": [],
+  "removedModels": [
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1",
-      "source": "OpenRouter :free",
-      "context": 1048576
+      "id": "scaledown/toolcall-fast:free",
+      "source": "OpenRouter :free"
     }
   ],
-  "removedModels": [],
   "newCandidates": [],
   "candidates": [
     {
@@ -106,8 +104,7 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models",
-        "mnfst-free-llm-apis"
+        "awesome-free-models"
       ],
       "isNew": false,
       "meta": {
@@ -124,8 +121,7 @@
       "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
       "source": "freellm-apis",
       "sources": [
-        "freellm-apis",
-        "mnfst-free-llm-apis"
+        "freellm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -143,7 +139,8 @@
       "source": "freellm-apis",
       "sources": [
         "freellm-apis",
-        "awesome-free-models"
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {
@@ -310,14 +307,24 @@
   ],
   "providerChanges": [
     {
-      "name": "NVIDIA NIM",
+      "name": "OpenRouter",
       "field": "freeModels",
-      "from": 85,
-      "to": 83
+      "from": 26,
+      "to": 27
     }
   ],
   "statusChanges": [],
   "history": [
+    {
+      "at": "2026-12-23T13:00:11+00:00",
+      "type": "removed_models",
+      "text": "OpenRouter :free: пропала из бесплатных — scaledown/toolcall-fast:free"
+    },
+    {
+      "at": "2026-12-23T13:00:11+00:00",
+      "type": "provider_change",
+      "text": "OpenRouter: бесплатных моделей 26 → 27"
+    },
     {
       "at": "2026-12-22T13:23:31+00:00",
       "type": "new_models",
