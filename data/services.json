@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:00:01+00:00",
+  "generatedAt": "2026-12-24T13:08:15+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1771,23 +1771,16 @@
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-23T12:59:57+00:00",
+      "fetchedAt": "2026-12-24T13:08:10+00:00",
       "error": null
     },
     "opencodeZen": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "models": [
         {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304,
-          "tools": true,
-          "open_weights": false
-        },
-        {
           "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
+          "name": "Hy4.1 flash Free",
           "context": 1048576,
           "tools": true,
           "open_weights": true
@@ -1850,7 +1843,7 @@
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-23T12:59:57+00:00",
+      "fetchedAt": "2026-12-24T13:08:10+00:00",
       "error": null
     }
   },
@@ -1859,43 +1852,43 @@
     "openrouter": 200,
     "antigravity": 200,
     "kiro": 200,
-    "groq": 200,
-    "antigravity-cli": 200,
     "cerebras": 200,
+    "antigravity-cli": 200,
+    "groq": 200,
     "cursor": 200,
     "cline": 200,
-    "github-copilot": 200,
     "deepseek": 202,
+    "github-copilot": 200,
     "windsurf": 200,
-    "qwen-code": 200,
-    "google-ai-studio": 200,
-    "copilot-ms": 200,
-    "workbuddy": 200,
     "qwen-chat": 200,
+    "qwen-code": 200,
+    "copilot-ms": 200,
+    "google-ai-studio": 200,
     "claude-free": 403,
+    "workbuddy": 200,
+    "kilo-code": 200,
     "gemini-app": 200,
+    "trae": 200,
     "chatgpt": 200,
     "colab": 200,
     "duckduckgo-ai": 200,
-    "trae": 200,
     "kaggle": 200,
-    "kilo-code": 200,
     "ollama": 200,
     "cloudflare": 200,
     "nvidia-nim": 200,
     "lm-studio": 200,
-    "sambanova": 200,
     "huggingface": 200,
-    "le-chat": 403,
-    "codespaces": 200,
+    "sambanova": 200,
     "llm7": 200,
+    "le-chat": 403,
     "pollinations": 200,
-    "gigachat": 200,
+    "codespaces": 200,
     "zai": 200,
     "cohere": 200,
     "mistral": 200,
     "ovh": 200,
-    "kimi": 200
+    "kimi": 200,
+    "gigachat": 200
   },
   "stats": {
     "services": 41,
@@ -1904,23 +1897,23 @@
     "noSignup": 8,
     "featured": 9,
     "openrouterFree": 14,
-    "zenFree": 10,
+    "zenFree": 9,
     "checkedOnline": 39,
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-23T13:00:11+00:00",
-    "run": 10,
+    "generatedAt": "2026-12-24T13:08:36+00:00",
+    "run": 11,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
-      "candidatesTotal": 95,
+      "candidatesTotal": 94,
       "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
       "orFree": 14,
-      "zenFree": 10
+      "zenFree": 9
     },
     "sources": [
       {
@@ -1928,7 +1921,7 @@
         "title": "awesome-freellm-apis (freellm.net)",
         "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
         "ok": true,
-        "entries": 21,
+        "entries": 0,
         "newCount": 0,
         "error": null
       },
@@ -1963,178 +1956,29 @@
     "newModels": [],
     "removedModels": [
       {
-        "id": "scaledown/toolcall-fast:free",
-        "source": "OpenRouter :free"
+        "id": "subq-savant-1.4-free",
+        "source": "OpenCode Zen"
       }
     ],
     "newCandidates": [],
     "candidates": [
       {
-        "name": "ModelScope",
-        "url": "https://modelscope.cn",
-        "domain": "modelscope.cn",
-        "desc": "35 бесплатных моделей · карта: registration · контекст 1M · Multimodal",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models",
-          "mnfst-free-llm-apis"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 35,
-          "card": "Registration",
-          "context": "1M",
-          "modalities": "Multimodal"
-        }
-      },
-      {
-        "name": "Agnes AI",
-        "url": "https://platform.agnes-ai.com",
-        "domain": "platform.agnes-ai.com",
-        "desc": "6 бесплатных моделей · карта: no · контекст 256K · Multimodal",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 6,
-          "card": "No",
-          "context": "256K",
-          "modalities": "Multimodal"
-        }
-      },
-      {
-        "name": "Aion Labs",
-        "url": "https://www.aionlabs.ai",
-        "domain": "aionlabs.ai",
-        "desc": "4 бесплатных моделей · карта: no · контекст 128K · Text, Reasoning",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 4,
-          "card": "No",
-          "context": "128K",
-          "modalities": "Text, Reasoning"
-        }
-      },
-      {
-        "name": "Gonka Broker",
-        "url": "https://app.gonkabroker.com",
-        "domain": "app.gonkabroker.com",
-        "desc": "4 бесплатных моделей · карта: no · контекст 400K · Multimodal",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 4,
-          "card": "No",
-          "context": "400K",
-          "modalities": "Multimodal"
-        }
-      },
-      {
-        "name": "Z AI (Zhipu AI)",
-        "url": "https://open.bigmodel.cn",
-        "domain": "open.bigmodel.cn",
-        "desc": "4 бесплатных моделей · карта: no · контекст 200K · Multimodal",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models",
-          "mnfst-free-llm-apis"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 4,
-          "card": "No",
-          "context": "200K",
-          "modalities": "Multimodal"
-        }
-      },
-      {
-        "name": "Chutes.ai",
-        "url": "https://chutes.ai",
-        "domain": "chutes.ai",
-        "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text, Reasoning",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 2,
-          "card": "No",
-          "context": "131K",
-          "modalities": "Text, Reasoning"
-        }
-      },
-      {
-        "name": "Glhf.chat",
-        "url": "https://glhf.chat",
-        "domain": "glhf.chat",
-        "desc": "2 бесплатных моделей · карта: no · контекст 131K · Text",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis",
-          "awesome-free-models"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 2,
-          "card": "No",
-          "context": "131K",
-          "modalities": "Text"
-        }
-      },
-      {
-        "name": "Grok (xAI)",
-        "url": "https://console.x.ai",
-        "domain": "console.x.ai",
-        "desc": "2 бесплатных моделей · карта: registration · контекст 131K · Text",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 2,
-          "card": "Registration",
-          "context": "131K",
-          "modalities": "Text"
-        }
-      },
-      {
-        "name": "SiliconFlow",
-        "url": "https://cloud.siliconflow.cn",
-        "domain": "cloud.siliconflow.cn",
-        "desc": "2 бесплатных моделей · карта: no · контекст 0 · Text",
-        "source": "freellm-apis",
-        "sources": [
-          "freellm-apis"
-        ],
-        "isNew": false,
-        "meta": {
-          "freeModels": 2,
-          "card": "No",
-          "context": "0",
-          "modalities": "Text"
-        }
-      },
-      {
         "name": "9Router",
         "url": "https://9router.com/",
         "domain": "9router.com",
         "desc": "Open-source gateway connecting 40+ providers with RTK token compression (2-4x reduction). One API key for all services. Free-tier routing to Kiro AI (~50 credits/mo: Claude 4.5 + GLM-5 + MiniMax), OpenCode Free (no auth), and Vertex AI ($30",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "Agnes AI",
+        "url": "https://platform.agnes-ai.com/",
+        "domain": "platform.agnes-ai.com",
+        "desc": "5 free models — Free tier with Agnes 1.5/2.0 Flash and image models. 256K context, 30 RPM. Registration only, no credit card.",
         "source": "awesome-free-models",
         "sources": [
           "awesome-free-models"
@@ -2179,6 +2023,19 @@
         "meta": {}
       },
       {
+        "name": "Aion Labs",
+        "url": "https://www.aionlabs.ai",
+        "domain": "aionlabs.ai",
+        "desc": "7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required.",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
         "name": "Alibaba DashScope",
         "url": "https://cn.aliyun.com/product/bailian",
         "domain": "cn.aliyun.com",
@@ -2213,18 +2070,100 @@
         ],
         "isNew": false,
         "meta": {}
-      }
-    ],
-    "providerChanges": [
+      },
       {
-        "name": "OpenRouter",
-        "field": "freeModels",
-        "from": 26,
-        "to": 27
+        "name": "AnyAPI",
+        "url": "https://anyapi.ai/",
+        "domain": "anyapi.ai",
+        "desc": "15 free models — 400+ models with OpenAI-compatible API. Free tier: 100K tokens/day, unlimited users. Includes free and basic models. No credit card required.",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "AnythingLLM",
+        "url": "https://anythingllm.com/",
+        "domain": "anythingllm.com",
+        "desc": "All-in-one desktop app for chatting with documents and models. Built-in RAG pipeline. GitHub",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "Arize AX",
+        "url": "https://arize.com/",
+        "domain": "arize.com",
+        "desc": "AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents and applications. Free plan includes unlimited users and evals, 25k spans and 1GB ingestion per month, 15-day retention, and ",
+        "source": "free-for-dev",
+        "sources": [
+          "free-for-dev"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "AxForge",
+        "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3D8WJb2eHI4sZuEDA52drBKw%26nonce%3DCx4NBZ7TesfBscGdIMbYbw%26code_challenge%3DCRSNMOf6PE24vFxMiMSV-DwBtSjvu1tG_QjoZdtD5Tc%26code_challenge_method%3DS256%26theme%3Ddark",
+        "domain": "id.atom9.com",
+        "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+        "source": "mnfst-free-llm-apis",
+        "sources": [
+          "mnfst-free-llm-apis"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "BazaarLink",
+        "url": "https://bazaarlink.ai/",
+        "domain": "bazaarlink.ai",
+        "desc": "Free OpenAI-compatible API with auto:free routing to zero-cost models. No credit card, no trial expiry. 10 RPM, 130 req/day.",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "Big-AGI",
+        "url": "https://big-agi.com/",
+        "domain": "big-agi.com",
+        "desc": "Feature-rich AI chat with personas, multi-model support, voice, and code execution. GitHub",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
+        "name": "Black Forest Labs",
+        "url": "https://api.bfl.ai/",
+        "domain": "api.bfl.ai",
+        "desc": "2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required.",
+        "source": "awesome-free-models",
+        "sources": [
+          "awesome-free-models"
+        ],
+        "isNew": false,
+        "meta": {}
       }
     ],
+    "providerChanges": [],
     "statusChanges": [],
     "history": [
+      {
+        "at": "2026-12-24T13:08:36+00:00",
+        "type": "removed_models",
+        "text": "OpenCode Zen: пропала из бесплатных — subq-savant-1.4-free"
+      },
       {
         "at": "2026-12-23T13:00:11+00:00",
         "type": "removed_models",
