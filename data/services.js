@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-25T12:58:19+00:00",
+  "generatedAt": "2026-12-26T12:19:47+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1772,7 +1772,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-25T12:58:16+00:00",
+      "fetchedAt": "2026-12-26T12:19:42+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1844,52 +1844,52 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-25T12:58:16+00:00",
+      "fetchedAt": "2026-12-26T12:19:42+00:00",
       "error": null
     }
   },
   "status": {
-    "opencode": 200,
     "openrouter": 200,
-    "antigravity": 200,
-    "github-copilot": 200,
-    "kiro": 200,
-    "groq": 200,
-    "antigravity-cli": 200,
+    "opencode": 200,
+    "google-ai-studio": 200,
     "cerebras": 200,
-    "qwen-code": 200,
-    "cline": 200,
+    "antigravity": 200,
+    "antigravity-cli": 200,
+    "github-copilot": 200,
+    "groq": 200,
     "cursor": 200,
-    "duckduckgo-ai": 200,
-    "windsurf": 200,
+    "kiro": 200,
+    "qwen-code": 200,
     "deepseek": 202,
+    "windsurf": 200,
+    "duckduckgo-ai": 200,
     "workbuddy": 200,
-    "gemini-app": 200,
     "copilot-ms": 200,
     "claude-free": 403,
+    "gemini-app": 200,
+    "cline": 200,
+    "qwen-chat": 200,
     "chatgpt": 200,
     "kilo-code": 200,
-    "google-ai-studio": 200,
-    "qwen-chat": 200,
-    "colab": 200,
     "kaggle": 200,
+    "colab": 200,
     "ollama": 200,
-    "codespaces": 200,
     "cloudflare": 200,
     "nvidia-nim": 200,
-    "lm-studio": 200,
-    "le-chat": 403,
-    "huggingface": 200,
-    "pollinations": 200,
-    "sambanova": 200,
+    "codespaces": 200,
     "mistral": 200,
-    "llm7": 200,
     "trae": 200,
+    "lm-studio": 200,
+    "huggingface": 200,
+    "le-chat": 403,
+    "pollinations": 200,
+    "llm7": 200,
+    "gigachat": 200,
     "zai": 200,
     "cohere": 200,
-    "gigachat": 200,
-    "kimi": 200,
-    "ovh": 200
+    "sambanova": 200,
+    "ovh": 200,
+    "kimi": 200
   },
   "stats": {
     "services": 41,
@@ -1903,13 +1903,13 @@ window.BEZLIMIT_DATA = {
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-25T12:58:29+00:00",
-    "run": 12,
+    "generatedAt": "2026-12-26T12:19:57+00:00",
+    "run": 13,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
       "sourcesTotal": 4,
-      "candidatesTotal": 91,
+      "candidatesTotal": 94,
       "candidatesNew": 0,
       "knownHits": 22,
       "seenTotal": 96,
@@ -2025,7 +2025,8 @@ window.BEZLIMIT_DATA = {
         "desc": "7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required.",
         "source": "awesome-free-models",
         "sources": [
-          "awesome-free-models"
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {}
@@ -2103,6 +2104,18 @@ window.BEZLIMIT_DATA = {
         "meta": {}
       },
       {
+        "name": "AxForge",
+        "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DCNqaRgLbRUT_Osg52FjShg%26nonce%3DM1m9eSQo1y0EPTGTUMPeKQ%26code_challenge%3DV-bD_VXo3iE8JKQmBMShPGgi4WZMMrN67d-s43CHTpU%26code_challenge_method%3DS256%26theme%3Ddark",
+        "domain": "id.atom9.com",
+        "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+        "source": "mnfst-free-llm-apis",
+        "sources": [
+          "mnfst-free-llm-apis"
+        ],
+        "isNew": false,
+        "meta": {}
+      },
+      {
         "name": "BazaarLink",
         "url": "https://bazaarlink.ai/",
         "domain": "bazaarlink.ai",
@@ -2131,18 +2144,6 @@ window.BEZLIMIT_DATA = {
         "url": "https://api.bfl.ai/",
         "domain": "api.bfl.ai",
         "desc": "2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required.",
-        "source": "awesome-free-models",
-        "sources": [
-          "awesome-free-models"
-        ],
-        "isNew": false,
-        "meta": {}
-      },
-      {
-        "name": "Bolt.new (StackBlitz)",
-        "url": "https://bolt.new/",
-        "domain": "bolt.new",
-        "desc": "Free tier for AI-powered full-stack web app development in browser.",
         "source": "awesome-free-models",
         "sources": [
           "awesome-free-models"

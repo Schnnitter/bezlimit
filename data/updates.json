@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T12:58:29+00:00",
-  "run": 12,
+  "generatedAt": "2026-12-26T12:19:57+00:00",
+  "run": 13,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 91,
+    "candidatesTotal": 94,
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
@@ -121,7 +121,8 @@
       "desc": "7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required.",
       "source": "awesome-free-models",
       "sources": [
-        "awesome-free-models"
+        "awesome-free-models",
+        "mnfst-free-llm-apis"
       ],
       "isNew": false,
       "meta": {}
@@ -199,6 +200,18 @@
       "meta": {}
     },
     {
+      "name": "AxForge",
+      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DCNqaRgLbRUT_Osg52FjShg%26nonce%3DM1m9eSQo1y0EPTGTUMPeKQ%26code_challenge%3DV-bD_VXo3iE8JKQmBMShPGgi4WZMMrN67d-s43CHTpU%26code_challenge_method%3DS256%26theme%3Ddark",
+      "domain": "id.atom9.com",
+      "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+      "source": "mnfst-free-llm-apis",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
       "name": "BazaarLink",
       "url": "https://bazaarlink.ai/",
       "domain": "bazaarlink.ai",
@@ -227,18 +240,6 @@
       "url": "https://api.bfl.ai/",
       "domain": "api.bfl.ai",
       "desc": "2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required.",
-      "source": "awesome-free-models",
-      "sources": [
-        "awesome-free-models"
-      ],
-      "isNew": false,
-      "meta": {}
-    },
-    {
-      "name": "Bolt.new (StackBlitz)",
-      "url": "https://bolt.new/",
-      "domain": "bolt.new",
-      "desc": "Free tier for AI-powered full-stack web app development in browser.",
       "source": "awesome-free-models",
       "sources": [
         "awesome-free-models"
