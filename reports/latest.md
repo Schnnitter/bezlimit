@@ -1,6 +1,6 @@
-# БЕЗЛИМИТ-бот — отчёт от 26 декабря 2026, 12:19
+# БЕЗЛИМИТ-бот — отчёт от 27 декабря 2026, 12:34
 
-Прогон №13 · источников: 4/4 · кандидатов во внешних каталогах: 94 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 9
+Прогон №14 · источников: 4/4 · кандидатов во внешних каталогах: 94 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 9
 
 ## Новые бесплатные модели
 - новых моделей с прошлого запуска нет
@@ -14,14 +14,14 @@
 - [AI21 Labs](https://www.ai21.com/) — $10 trial credits, valid for 7 days (not 3 months). Access to Jamba 1.5, Jamba 1.6, and other AI21 models. No credit card required to start. _( awesome-free-models )_
 - [Aider](https://aider.chat/) — AI pair programming in the terminal. Edits code in your local git repo. Supports GPT, Claude, and local models. GitHub _( awesome-free-models )_
 - [AINative Studio](https://ainative.studio/free-llm-api) — Free tier ended (was 10M tokens/month). Now a $5/mo Hobbyist plan with a 3-day trial only. 84+ models (Llama, DeepSeek, Mistral, Qwen). _( awesome-free-models )_
-- [Aion Labs](https://www.aionlabs.ai) — 7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required. _( awesome-free-models, mnfst-free-llm-apis )_
+- [Aion Labs](https://www.aionlabs.ai) — 7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required. _( awesome-free-models )_
 - [Alibaba DashScope](https://cn.aliyun.com/product/bailian) — Rebranded: DashScope → Alibaba Cloud Model Studio (Bailian). Free tier for new users (100M+ free tokens) on Qwen models via OpenAI-compatible API. (dashscope.aliyun.com now redirects to Bailian.) _( awesome-free-models )_
 - [Amazon Bedrock](https://aws.amazon.com/bedrock/) — $200 AWS credits for new customers. Access to Llama, Mistral, Claude, Titan, and other foundation models via API. _( awesome-free-models )_
 - [Anakin.ai](https://anakin.ai/) — 30 daily free credits for accessing multiple AI models. Web chat interface and API access. Supports GPT-4, Claude, and open-weight models. _( awesome-free-models )_
 - [AnyAPI](https://anyapi.ai/) — 15 free models — 400+ models with OpenAI-compatible API. Free tier: 100K tokens/day, unlimited users. Includes free and basic models. No credit card required. _( awesome-free-models )_
 - [AnythingLLM](https://anythingllm.com/) — All-in-one desktop app for chatting with documents and models. Built-in RAG pipeline. GitHub _( awesome-free-models )_
 - [Arize AX](https://arize.com/) — AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents and applications. Free plan includes unlimited users and evals, 25k spans and 1GB ingestion per month, 15-day retention, and  _( free-for-dev )_
-- [AxForge](https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DCNqaRgLbRUT_Osg52FjShg%26nonce%3DM1m9eSQo1y0EPTGTUMPeKQ%26code_challenge%3DV-bD_VXo3iE8JKQmBMShPGgi4WZMMrN67d-s43CHTpU%26code_challenge_method%3DS256%26theme%3Ddark) — Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16] _( mnfst-free-llm-apis )_
+- [AxForge](https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DDgjJ8w-wyWZT2m2MkE8c0Q%26nonce%3Dfx4x-BzorYuWiA44Yi3BAg%26code_challenge%3DIqJ--ljKZ2ZFlM7vEeXWjej45uIlEqCzzonAm6yzMiE%26code_challenge_method%3DS256%26theme%3Ddark) — Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16] _( mnfst-free-llm-apis )_
 - [BazaarLink](https://bazaarlink.ai/) — Free OpenAI-compatible API with auto:free routing to zero-cost models. No credit card, no trial expiry. 10 RPM, 130 req/day. _( awesome-free-models )_
 - [Big-AGI](https://big-agi.com/) — Feature-rich AI chat with personas, multi-model support, voice, and code execution. GitHub _( awesome-free-models )_
 - [Black Forest Labs](https://api.bfl.ai/) — 2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required. _( awesome-free-models )_
