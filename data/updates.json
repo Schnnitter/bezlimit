@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T12:34:35+00:00",
-  "run": 14,
+  "generatedAt": "2026-12-28T15:27:31+00:00",
+  "run": 15,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
@@ -200,7 +200,7 @@
     },
     {
       "name": "AxForge",
-      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DDgjJ8w-wyWZT2m2MkE8c0Q%26nonce%3Dfx4x-BzorYuWiA44Yi3BAg%26code_challenge%3DIqJ--ljKZ2ZFlM7vEeXWjej45uIlEqCzzonAm6yzMiE%26code_challenge_method%3DS256%26theme%3Ddark",
+      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3Dp3i-QHVifR7X5-oWYd-h-A%26nonce%3DHVAdo1jn1DcQ-9pU3AGaQQ%26code_challenge%3D-D-bnKRgeopPq7mV9k2BhAMNe8eFLF19bVujnZrmL90%26code_challenge_method%3DS256%26theme%3Ddark",
       "domain": "id.atom9.com",
       "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
       "source": "mnfst-free-llm-apis",
@@ -248,8 +248,20 @@
     }
   ],
   "providerChanges": [],
-  "statusChanges": [],
+  "statusChanges": [
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "from": 200,
+      "to": null
+    }
+  ],
   "history": [
+    {
+      "at": "2026-12-28T15:27:31+00:00",
+      "type": "status_change",
+      "text": "Kimi: сайт отвечал 200 → None"
+    },
     {
       "at": "2026-12-24T13:08:36+00:00",
       "type": "removed_models",
