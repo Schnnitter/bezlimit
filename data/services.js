@@ -1,6 +1,6 @@
 /* Сгенерировано parser/parse.py — не редактируй вручную. */
 window.BEZLIMIT_DATA = {
-  "generatedAt": "2026-12-28T15:27:21+00:00",
+  "generatedAt": "2026-12-29T14:27:33+00:00",
   "generator": "bezlimit/parser/parse.py",
   "catalog": {
     "meta": {
@@ -1772,7 +1772,7 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-28T15:27:07+00:00",
+      "fetchedAt": "2026-12-29T14:27:31+00:00",
       "error": null
     },
     "opencodeZen": {
@@ -1844,52 +1844,52 @@ window.BEZLIMIT_DATA = {
         }
       ],
       "source": "https://opencode.ai/zen/v1/models",
-      "fetchedAt": "2026-12-28T15:27:07+00:00",
+      "fetchedAt": "2026-12-29T14:27:31+00:00",
       "error": null
     }
   },
   "status": {
-    "openrouter": 200,
-    "opencode": 200,
-    "google-ai-studio": 200,
     "cerebras": 200,
+    "opencode": 200,
+    "openrouter": 200,
     "antigravity": 200,
     "kiro": 200,
-    "groq": 200,
-    "github-copilot": 200,
     "antigravity-cli": 200,
     "cursor": 200,
+    "groq": 200,
     "cline": 200,
-    "deepseek": 202,
-    "windsurf": 200,
-    "qwen-code": 200,
-    "duckduckgo-ai": 200,
-    "qwen-chat": 200,
-    "copilot-ms": 200,
-    "claude-free": 403,
-    "gemini-app": 200,
+    "github-copilot": 200,
+    "google-ai-studio": 200,
     "trae": 200,
-    "workbuddy": 200,
-    "chatgpt": 200,
+    "windsurf": 200,
+    "duckduckgo-ai": 200,
+    "qwen-code": 200,
     "kilo-code": 200,
-    "colab": 200,
+    "claude-free": 403,
+    "chatgpt": 200,
+    "copilot-ms": 200,
+    "gemini-app": 200,
     "kaggle": 200,
     "ollama": 200,
-    "cloudflare": 200,
-    "lm-studio": 200,
+    "deepseek": 202,
+    "workbuddy": 200,
     "codespaces": 200,
-    "nvidia-nim": 200,
+    "colab": 200,
+    "cloudflare": 200,
+    "qwen-chat": 200,
     "huggingface": 200,
-    "mistral": 200,
+    "nvidia-nim": 200,
+    "lm-studio": 200,
     "pollinations": 200,
     "le-chat": 403,
     "llm7": 200,
-    "cohere": 200,
     "zai": 200,
-    "sambanova": 200,
+    "cohere": 200,
     "gigachat": 200,
+    "sambanova": 200,
     "ovh": 200,
-    "kimi": null
+    "mistral": 200,
+    "kimi": 200
   },
   "stats": {
     "services": 41,
@@ -1899,12 +1899,12 @@ window.BEZLIMIT_DATA = {
     "featured": 9,
     "openrouterFree": 14,
     "zenFree": 9,
-    "checkedOnline": 38,
+    "checkedOnline": 39,
     "checkedTotal": 41
   },
   "updates": {
-    "generatedAt": "2026-12-28T15:27:31+00:00",
-    "run": 15,
+    "generatedAt": "2026-12-29T14:27:42+00:00",
+    "run": 16,
     "baseline": false,
     "stats": {
       "sourcesOk": 4,
@@ -2025,7 +2025,8 @@ window.BEZLIMIT_DATA = {
         "desc": "7 free models, registration only. Includes Aion 2.5. 128K context, 15 RPM. No credit card required.",
         "source": "awesome-free-models",
         "sources": [
-          "awesome-free-models"
+          "awesome-free-models",
+          "mnfst-free-llm-apis"
         ],
         "isNew": false,
         "meta": {}
@@ -2104,7 +2105,7 @@ window.BEZLIMIT_DATA = {
       },
       {
         "name": "AxForge",
-        "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3Dp3i-QHVifR7X5-oWYd-h-A%26nonce%3DHVAdo1jn1DcQ-9pU3AGaQQ%26code_challenge%3D-D-bnKRgeopPq7mV9k2BhAMNe8eFLF19bVujnZrmL90%26code_challenge_method%3DS256%26theme%3Ddark",
+        "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DYuf9DRieZJ_vuh3WfZ1KRA%26nonce%3DAtNCnMnu2olWWSKaRpzpvA%26code_challenge%3DgCY1brHawx_1V9i0pWK17Dvyznmi5E3mpywTltCe4qk%26code_challenge_method%3DS256%26theme%3Ddark",
         "domain": "id.atom9.com",
         "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
         "source": "mnfst-free-llm-apis",
@@ -2156,11 +2157,16 @@ window.BEZLIMIT_DATA = {
       {
         "id": "kimi",
         "name": "Kimi",
-        "from": 200,
-        "to": null
+        "from": null,
+        "to": 200
       }
     ],
     "history": [
+      {
+        "at": "2026-12-29T14:27:42+00:00",
+        "type": "status_change",
+        "text": "Kimi: сайт отвечал None → 200"
+      },
       {
         "at": "2026-12-28T15:27:31+00:00",
         "type": "status_change",
