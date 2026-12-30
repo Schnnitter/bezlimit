@@ -1,15 +1,12 @@
-# БЕЗЛИМИТ-бот — отчёт от 29 декабря 2026, 14:27
+# БЕЗЛИМИТ-бот — отчёт от 30 декабря 2026, 13:35
 
-Прогон №16 · источников: 4/4 · кандидатов во внешних каталогах: 94 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 9
+Прогон №17 · источников: 4/4 · кандидатов во внешних каталогах: 93 (новых: 0) · OpenRouter :free: 14 · OpenCode Zen: 9
 
 ## Новые бесплатные модели
 - новых моделей с прошлого запуска нет
 
 ## Новые сервисы во внешних каталогах (в нашем каталоге их ещё нет)
 - новых кандидатов нет
-
-## Изменились статусы сайтов
-- Kimi: нет ответа → 200
 
 ## Кандидаты, которых нет в нашем каталоге (топ)
 - [9Router](https://9router.com/) — Open-source gateway connecting 40+ providers with RTK token compression (2-4x reduction). One API key for all services. Free-tier routing to Kiro AI (~50 credits/mo: Claude 4.5 + GLM-5 + MiniMax), OpenCode Free (no auth), and Vertex AI ($30 _( awesome-free-models )_
@@ -24,10 +21,10 @@
 - [AnyAPI](https://anyapi.ai/) — 15 free models — 400+ models with OpenAI-compatible API. Free tier: 100K tokens/day, unlimited users. Includes free and basic models. No credit card required. _( awesome-free-models )_
 - [AnythingLLM](https://anythingllm.com/) — All-in-one desktop app for chatting with documents and models. Built-in RAG pipeline. GitHub _( awesome-free-models )_
 - [Arize AX](https://arize.com/) — AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents and applications. Free plan includes unlimited users and evals, 25k spans and 1GB ingestion per month, 15-day retention, and  _( free-for-dev )_
-- [AxForge](https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DYuf9DRieZJ_vuh3WfZ1KRA%26nonce%3DAtNCnMnu2olWWSKaRpzpvA%26code_challenge%3DgCY1brHawx_1V9i0pWK17Dvyznmi5E3mpywTltCe4qk%26code_challenge_method%3DS256%26theme%3Ddark) — Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16] _( mnfst-free-llm-apis )_
 - [BazaarLink](https://bazaarlink.ai/) — Free OpenAI-compatible API with auto:free routing to zero-cost models. No credit card, no trial expiry. 10 RPM, 130 req/day. _( awesome-free-models )_
 - [Big-AGI](https://big-agi.com/) — Feature-rich AI chat with personas, multi-model support, voice, and code execution. GitHub _( awesome-free-models )_
 - [Black Forest Labs](https://api.bfl.ai/) — 2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required. _( awesome-free-models )_
+- [Bolt.new (StackBlitz)](https://bolt.new/) — Free tier for AI-powered full-stack web app development in browser. _( awesome-free-models )_
 
 ## Источники
 

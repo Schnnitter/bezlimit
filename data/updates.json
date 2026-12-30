@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T14:27:42+00:00",
-  "run": 16,
+  "generatedAt": "2026-12-30T13:35:06+00:00",
+  "run": 17,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 94,
+    "candidatesTotal": 93,
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 96,
@@ -200,18 +200,6 @@
       "meta": {}
     },
     {
-      "name": "AxForge",
-      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3DYuf9DRieZJ_vuh3WfZ1KRA%26nonce%3DAtNCnMnu2olWWSKaRpzpvA%26code_challenge%3DgCY1brHawx_1V9i0pWK17Dvyznmi5E3mpywTltCe4qk%26code_challenge_method%3DS256%26theme%3Ddark",
-      "domain": "id.atom9.com",
-      "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
-      "source": "mnfst-free-llm-apis",
-      "sources": [
-        "mnfst-free-llm-apis"
-      ],
-      "isNew": false,
-      "meta": {}
-    },
-    {
       "name": "BazaarLink",
       "url": "https://bazaarlink.ai/",
       "domain": "bazaarlink.ai",
@@ -246,17 +234,22 @@
       ],
       "isNew": false,
       "meta": {}
+    },
+    {
+      "name": "Bolt.new (StackBlitz)",
+      "url": "https://bolt.new/",
+      "domain": "bolt.new",
+      "desc": "Free tier for AI-powered full-stack web app development in browser.",
+      "source": "awesome-free-models",
+      "sources": [
+        "awesome-free-models"
+      ],
+      "isNew": false,
+      "meta": {}
     }
   ],
   "providerChanges": [],
-  "statusChanges": [
-    {
-      "id": "kimi",
-      "name": "Kimi",
-      "from": null,
-      "to": 200
-    }
-  ],
+  "statusChanges": [],
   "history": [
     {
       "at": "2026-12-29T14:27:42+00:00",
