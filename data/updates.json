@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T14:25:11+00:00",
-  "run": 19,
+  "generatedAt": "2027-01-02T12:56:04+00:00",
+  "run": 20,
   "baseline": false,
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 4,
-    "candidatesTotal": 95,
+    "candidatesTotal": 98,
     "candidatesNew": 0,
     "knownHits": 22,
     "seenTotal": 100,
@@ -200,6 +200,18 @@
       "meta": {}
     },
     {
+      "name": "AxForge",
+      "url": "https://id.atom9.com/login?next=%2Foidc%2Fauthorize%3Fclient_id%3Da9-vSV2GG9TvCU4rqcjCgn4PYFy%26redirect_uri%3Dhttps%253A%252F%252Fconsole.axforge.ai%252Foidc%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bprofile%2Bemail%26state%3D0ft3YgHsqWRF3tlDSmv7ag%26nonce%3DhFAkhWWfo0VOBMKlXB3m8A%26code_challenge%3DMCLJfdnnLETC1zqsZVdV4C8xuityhAM8Qaw6GaEqtks%26code_challenge_method%3DS256%26theme%3Ddark",
+      "domain": "id.atom9.com",
+      "desc": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]",
+      "source": "mnfst-free-llm-apis",
+      "sources": [
+        "mnfst-free-llm-apis"
+      ],
+      "isNew": false,
+      "meta": {}
+    },
+    {
       "name": "BazaarLink",
       "url": "https://bazaarlink.ai/",
       "domain": "bazaarlink.ai",
@@ -228,18 +240,6 @@
       "url": "https://api.bfl.ai/",
       "domain": "api.bfl.ai",
       "desc": "2 free models — Free Flux 2 Dev and Flux Kontext Dev image generation via API. Rate-limited, no credit card required.",
-      "source": "awesome-free-models",
-      "sources": [
-        "awesome-free-models"
-      ],
-      "isNew": false,
-      "meta": {}
-    },
-    {
-      "name": "Bolt.new (StackBlitz)",
-      "url": "https://bolt.new/",
-      "domain": "bolt.new",
-      "desc": "Free tier for AI-powered full-stack web app development in browser.",
       "source": "awesome-free-models",
       "sources": [
         "awesome-free-models"
